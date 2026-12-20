@@ -36,6 +36,18 @@ EXTENDED_POOL_PATH    = ROOT / "data" / "practice-pool-extended.json"
 GSM8K_DAILY_ENABLED   = os.getenv("GSM8K_DAILY_ENABLED", "1").strip().lower() not in ("0", "false", "off")
 GSM8K_DAILY_PER_GRADE = max(0, int(os.getenv("GSM8K_DAILY_PER_GRADE", "1") or "1"))
 GSM8K_DAILY_GRADES    = (4, 5, 6, 7)
+GSM8K_DAILY_SOURCE    = "gsm8k"
+
+# EDUMATH daily library — teacher-rated questions reserved for the daily quiz
+# (grades 3-5 only; the source dataset has no MaC=1 questions outside that
+# range). Kept in a separate file from the practice pool so a question used
+# in the daily rotation never also appears on the practice pages.
+# Set EDUMATH_DAILY_ENABLED=0 to disable.
+EDUMATH_LIBRARY_PATH  = ROOT / "data" / "edumath-daily-library.json"
+EDUMATH_DAILY_ENABLED   = os.getenv("EDUMATH_DAILY_ENABLED", "1").strip().lower() not in ("0", "false", "off")
+EDUMATH_DAILY_PER_GRADE = max(0, int(os.getenv("EDUMATH_DAILY_PER_GRADE", "1") or "1"))
+EDUMATH_DAILY_GRADES    = (3, 4, 5)
+EDUMATH_DAILY_SOURCE    = "edumath"
 
 HELPERS_JS = r"""
 <script>
@@ -398,30 +410,44 @@ def parse_grade_sections(text):
     return sections
 
 
-def _gsm8k_daily_picks(today):
-    """Deterministically pick GSM8K_DAILY_PER_GRADE pool questions per grade,
-    rotating through the pool by day so coverage is even and no question
-    repeats until its grade's pool is exhausted."""
-    if not GSM8K_DAILY_ENABLED or GSM8K_DAILY_PER_GRADE <= 0 or not EXTENDED_POOL_PATH.exists():
+def _daily_pool_picks(today, path, grades, source, per_grade, enabled):
+    """Deterministically pick `per_grade` pool questions per grade from
+    `path`, restricted to records whose `_source` matches `source` (the merged
+    practice pool now also holds edumath records — each daily path must draw
+    only from its own source). Rotates through the pool by day so coverage is
+    even and no question repeats until its grade's pool is exhausted."""
+    if not enabled or per_grade <= 0 or not path.exists():
         return {}
     try:
-        pool = json.loads(EXTENDED_POOL_PATH.read_text(encoding="utf-8"))
+        pool = json.loads(path.read_text(encoding="utf-8"))
     except Exception as e:
-        print(f"WARN: Could not load GSM8K pool ({e}) — daily injection skipped.")
+        print(f"WARN: Could not load {source} pool ({e}) — daily injection skipped.")
         return {}
 
     day_num = datetime.date.fromisoformat(today).toordinal()
     picks = {}
-    for g in GSM8K_DAILY_GRADES:
+    for g in grades:
         grade_pool = sorted(
-            (q for q in pool if q.get("grade") == g),
+            (q for q in pool if q.get("grade") == g and q.get("_source") == source),
             key=lambda q: q.get("_sourceId") or "",
         )
         if not grade_pool:
             continue
-        start = (day_num * GSM8K_DAILY_PER_GRADE) % len(grade_pool)
-        picks[g] = [grade_pool[(start + i) % len(grade_pool)] for i in range(GSM8K_DAILY_PER_GRADE)]
+        start = (day_num * per_grade) % len(grade_pool)
+        picks[g] = [grade_pool[(start + i) % len(grade_pool)] for i in range(per_grade)]
     return picks
+
+
+def _gsm8k_daily_picks(today):
+    return _daily_pool_picks(today, EXTENDED_POOL_PATH, GSM8K_DAILY_GRADES,
+                             GSM8K_DAILY_SOURCE, GSM8K_DAILY_PER_GRADE,
+                             GSM8K_DAILY_ENABLED)
+
+
+def _edumath_daily_picks(today):
+    return _daily_pool_picks(today, EDUMATH_LIBRARY_PATH, EDUMATH_DAILY_GRADES,
+                             EDUMATH_DAILY_SOURCE, EDUMATH_DAILY_PER_GRADE,
+                             EDUMATH_DAILY_ENABLED)
 
 
 def _gsm8k_translate_batch(picks):
@@ -486,16 +512,20 @@ def _gsm8k_item_md(q, num, fr, title):
     )
 
 
-def _replace_item(section, new_item, difficulty):
-    """Replace the LAST numbered item in a grade section whose [Difficulty] tag
-    matches `difficulty` (fallback: last item overall). Keeps the item count
-    and the Easy→Medium→Hard ordering intact."""
+def _replace_item(section, new_item, difficulty, prefer_last=True):
+    """Replace a numbered item in a grade section whose [Difficulty] tag
+    matches `difficulty`. prefer_last=True replaces the LAST match (fallback:
+    last item); prefer_last=False replaces the FIRST match (fallback: first
+    item) — used by the second pool injector so two curated picks in one
+    grade don't overwrite each other when they share a difficulty. Keeps the
+    item count and the Easy→Medium→Hard ordering intact."""
     matches = list(re.finditer(r"^(\d+)\.\s*\*\*\[(\w+)\]", section, re.MULTILINE))
     if not matches:
         return section, None
+    ordered = list(reversed(matches)) if prefer_last else matches
     target = next(
-        (m for m in reversed(matches) if m.group(2).lower() == str(difficulty).lower()),
-        matches[-1],
+        (m for m in ordered if m.group(2).lower() == str(difficulty).lower()),
+        matches[-1] if prefer_last else matches[0],
     )
     idx = matches.index(target)
     end = matches[idx + 1].start() if idx + 1 < len(matches) else len(section)
@@ -503,11 +533,10 @@ def _replace_item(section, new_item, difficulty):
     return section[:target.start()] + new_item + section[end:], target
 
 
-def inject_gsm8k_daily_questions(text, today):
-    """Swap one LLM-generated item per grade (G4-G7) for a curated GSM8K pool
+def _inject_pool_daily_questions(text, today, picks, prefer_last, label):
+    """Swap one LLM-generated item per covered grade for a curated pool
     question. Runs AFTER review_and_fix_quiz so curated content is never
     rewritten by the review pass."""
-    picks = _gsm8k_daily_picks(today)
     if not picks:
         return text
     translations = _gsm8k_translate_batch(picks)
@@ -523,7 +552,8 @@ def inject_gsm8k_daily_questions(text, today):
             item = _gsm8k_item_md(q, 0, meta.get("fr") or "", meta.get("title"))
             if not item:
                 continue
-            section, target = _replace_item(section, item, q.get("_difficulty"))
+            section, target = _replace_item(section, item, q.get("_difficulty"),
+                                            prefer_last=prefer_last)
             if target is not None:
                 total += 1
         new_text, n = re.subn(
@@ -534,8 +564,21 @@ def inject_gsm8k_daily_questions(text, today):
         if n:
             text = new_text
     if total:
-        print(f"INFO: Injected {total} GSM8K question(s) into the daily quiz (grades {sorted(picks)}).")
+        print(f"INFO: Injected {total} {label} question(s) into the daily quiz (grades {sorted(picks)}).")
     return text
+
+
+def inject_gsm8k_daily_questions(text, today):
+    return _inject_pool_daily_questions(
+        text, today, _gsm8k_daily_picks(today), prefer_last=True, label="GSM8K")
+
+
+def inject_edumath_daily_questions(text, today):
+    """Grades 3-5 draw from data/edumath-daily-library.json. Runs after the
+    GSM8K pass and replaces the FIRST matching-difficulty item so the two
+    curated picks don't overwrite each other in grades 4-5."""
+    return _inject_pool_daily_questions(
+        text, today, _edumath_daily_picks(today), prefer_last=False, label="EDUMATH")
 
 
 def extract_qa_pairs(content):
@@ -1048,8 +1091,10 @@ FINAL CHECK before outputting: Verify you have 12 grade sections (G1-G12), each 
         # Second AI review pass: fix any validation errors before publishing
         text = review_and_fix_quiz(text)
 
-        # Phase 3: swap in curated GSM8K questions for grades 4-7
+        # Phase 3: swap in curated pool questions (GSM8K for grades 4-7,
+        # EDUMATH library for grades 3-5)
         text = inject_gsm8k_daily_questions(text, today)
+        text = inject_edumath_daily_questions(text, today)
         text = inject_daily_challenges(text, today, _replace_item)
 
         md_path.write_text(text + "\n", encoding="utf-8")

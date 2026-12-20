@@ -1,0 +1,74 @@
+{
+  "dataset": "EDUMATH_annotations (Christ et al., ACL 2026, arXiv:2510.06965) — GPL-3.0",
+  "source_file": "annotated_data.csv",
+  "total_rows_in_csv": 3014,
+  "rows_with_MaC_1": 1552,
+  "automated_checks": {
+    "answer_shape_distribution": {
+      "int": 970,
+      "other": 169,
+      "decimal": 235,
+      "mixed_number": 5,
+      "fraction": 123,
+      "null": 1,
+      "currency": 48,
+      "number_with_unit": 1
+    },
+    "arithmetic_self_consistency_checked": 1196,
+    "arithmetic_self_consistency_passed": 1005,
+    "suitability_keyword_hits": 3,
+    "exact_duplicates_within_batch": 0,
+    "near_duplicates_within_batch": 38,
+    "exact_duplicates_vs_existing_pool": 0
+  },
+  "review_status_counts": {
+    "auto_ok": 979,
+    "rejected": 173,
+    "needs_review": 400
+  },
+  "grade_distribution_MaC_1": {
+    "3": 390,
+    "4": 494,
+    "5": 668
+  },
+  "topic_distribution_MaC_1": {
+    "Measurement": 391,
+    "Multiplication & Division": 171,
+    "Money": 363,
+    "Word Problems (general)": 76,
+    "Time": 323,
+    "Fractions": 187,
+    "Geometry": 4,
+    "Counting & Comparison": 19,
+    "Percentages": 13,
+    "Ratios & Rates": 5
+  },
+  "difficulty_distribution_MaC_1": {
+    "medium": 675,
+    "hard": 507,
+    "easy": 370
+  },
+  "readable_step_count_distribution": {
+    "1": 1,
+    "2": 26,
+    "3": 181,
+    "4": 162,
+    "5": 237,
+    "6": 220,
+    "7": 218,
+    "8": 190,
+    "9": 106,
+    "10": 68,
+    "11": 44,
+    "12": 30,
+    "13": 21,
+    "14": 16,
+    "15": 11,
+    "16": 8,
+    "17": 5,
+    "18": 4,
+    "19": 2,
+    "21": 1,
+    "22": 1
+  }
+}

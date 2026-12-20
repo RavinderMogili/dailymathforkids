@@ -361,7 +361,16 @@
     document.getElementById('pq-progress').textContent = `${practiceState.current + 1} / ${practiceState.count}`;
     document.getElementById('pq-score').textContent = `${practiceState.correct} correct`;
     document.getElementById('pq-topic').textContent = q.topic;
-    document.getElementById('pq-attribution').style.display = (q._source === 'gsm8k') ? 'block' : 'none';
+    const attrEl = document.getElementById('pq-attribution');
+    if (q._source === 'gsm8k') {
+      attrEl.textContent = 'Adapted from GSM8K (OpenAI, MIT License)';
+      attrEl.style.display = 'block';
+    } else if (q._source === 'edumath') {
+      attrEl.textContent = 'Adapted from EDUMATH (Christ et al., GPL-3.0)';
+      attrEl.style.display = 'block';
+    } else {
+      attrEl.style.display = 'none';
+    }
     document.getElementById('pq-question').textContent = q.question;
     document.getElementById('pq-feedback').style.display = 'none';
     document.getElementById('pq-funfact').style.display = 'none';

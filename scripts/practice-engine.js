@@ -1004,11 +1004,12 @@ function loadPracticePool() {
 }
 
 // ── Extended (curated, external-dataset) word-problem pool ────────────────
-// Disabled by default — a controlled, reversible rollout. Flip to true (or
-// pass ?enableExtendedPool=1 for manual testing) once the pilot is approved.
-// See tools/word-problems/README.md for provenance, license, and how this
-// file (data/practice-pool-extended.json) was produced and reviewed.
-const EXTENDED_POOL_ENABLED = false;
+// Enabled 2026-12-20: GSM8K records (grades 4-7, MIT) plus EDUMATH records
+// (grades 3-5, GPL-3.0 — see tools/edumath-pilot/THIRD_PARTY_NOTICES.md).
+// Pass ?enableExtendedPool=0 on a local dev host to disable for testing.
+// See tools/word-problems/README.md and tools/edumath-pilot/README.md for
+// provenance and how data/practice-pool-extended.json was produced.
+const EXTENDED_POOL_ENABLED = true;
 const EXTENDED_POOL_SEEN_KEY = 'dmk_extpool_seen_ids';
 const EXTENDED_POOL_SEEN_WINDOW = 60; // don't repeat the last N shown, per browser
 

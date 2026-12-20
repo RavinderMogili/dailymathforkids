@@ -14,7 +14,7 @@ const path = require('path');
 
 const SOURCE = fs.readFileSync(path.join(__dirname, 'practice-engine.js'), 'utf8');
 
-function freshLoad({ enabled = false, extendedPool = [], practicePool = [], hostname = 'localhost' } = {}) {
+function freshLoad({ enabled = false, extendedPool = [], practicePool = [], hostname = 'localhost', search } = {}) {
   const localStorageStore = {};
   const sandbox = {
     console,
@@ -26,7 +26,7 @@ function freshLoad({ enabled = false, extendedPool = [], practicePool = [], host
     },
     window: {
       DMK_ROOT: './',
-      location: { search: enabled ? '?enableExtendedPool=1' : '', hostname, protocol: 'http:' },
+      location: { search: search !== undefined ? search : (enabled ? '?enableExtendedPool=1' : ''), hostname, protocol: 'http:' },
     },
     fetch: (url) => {
       if (url.includes('practice-pool-extended.json')) {
@@ -58,8 +58,19 @@ async function settle() {
 }
 
 describe('extended pool feature flag', () => {
-  test('disabled by default: extended pool never contributes questions', async () => {
+  test('enabled by default (compiled-in flag): extended pool contributes questions', async () => {
     const ctx = freshLoad({ enabled: false, extendedPool: [makeExtRecord('gsm8k-1', 4)] });
+    expect(ctx.isExtendedPoolEnabled()).toBe(true);
+    await settle();
+    const pool = ctx.getPoolQuestions(4, []);
+    expect(pool.some(q => q._sourceId === 'gsm8k-1')).toBe(true);
+  });
+
+  test('?enableExtendedPool=0 on a local dev host still disables the pool for testing', async () => {
+    const ctx = freshLoad({
+      search: '?enableExtendedPool=0', extendedPool: [makeExtRecord('gsm8k-1', 4)],
+      hostname: 'localhost',
+    });
     expect(ctx.isExtendedPoolEnabled()).toBe(false);
     await settle();
     const pool = ctx.getPoolQuestions(4, []);
@@ -74,15 +85,22 @@ describe('extended pool feature flag', () => {
     expect(pool.some(q => q._sourceId === 'gsm8k-1')).toBe(true);
   });
 
-  test('query param is IGNORED on a production-looking hostname — cannot self-enable on the live site', async () => {
+  test('non-dev hostnames always use the compiled-in flag — the query param cannot change it', async () => {
     const ctx = freshLoad({
       enabled: true, extendedPool: [makeExtRecord('gsm8k-1', 4)],
       hostname: 'dailymathforkids.com',
     });
-    expect(ctx.isExtendedPoolEnabled()).toBe(false);
+    expect(ctx.isExtendedPoolEnabled()).toBe(true);
     await settle();
     const pool = ctx.getPoolQuestions(4, []);
-    expect(pool.some(q => q._sourceId === 'gsm8k-1')).toBe(false);
+    expect(pool.some(q => q._sourceId === 'gsm8k-1')).toBe(true);
+
+    // ...and a =0 param cannot disable it there either
+    const ctxOff = freshLoad({
+      search: '?enableExtendedPool=0', extendedPool: [makeExtRecord('gsm8k-1', 4)],
+      hostname: 'dailymathforkids.com',
+    });
+    expect(ctxOff.isExtendedPoolEnabled()).toBe(true);
   });
 
   test('query param is ignored on any non-dev hostname, not just the known production domain', async () => {
@@ -90,7 +108,7 @@ describe('extended pool feature flag', () => {
       enabled: true, extendedPool: [makeExtRecord('gsm8k-1', 4)],
       hostname: 'some-preview-deploy.example.com',
     });
-    expect(ctx.isExtendedPoolEnabled()).toBe(false);
+    expect(ctx.isExtendedPoolEnabled()).toBe(true);
   });
 
   test('127.0.0.1 and a file:// preview both count as local dev', () => {
@@ -193,19 +211,35 @@ describe('real approved-pool data integrity guarantees', () => {
   const realPool = JSON.parse(fs.readFileSync(
     path.join(__dirname, '..', 'data', 'practice-pool-extended.json'), 'utf8'));
 
-  test('every approved record is grade 4-7 (the assessed, reviewed range)', () => {
-    const grades = new Set(realPool.map(q => q.grade));
-    for (const g of grades) expect(g).toBeGreaterThanOrEqual(4);
-    for (const g of grades) expect(g).toBeLessThanOrEqual(7);
+  test('every approved record is within the assessed, reviewed range for its source', () => {
+    // GSM8K records were assessed/reviewed for grades 4-7; EDUMATH
+    // (teacher-rated MaC=1) records only exist for grades 3-5.
+    for (const q of realPool) {
+      if (q._source === 'edumath') {
+        expect(q.grade).toBeGreaterThanOrEqual(3);
+        expect(q.grade).toBeLessThanOrEqual(5);
+      } else {
+        expect(q.grade).toBeGreaterThanOrEqual(4);
+        expect(q.grade).toBeLessThanOrEqual(7);
+      }
+    }
   });
 
   test('requesting an out-of-range grade never surfaces an extended-pool question', async () => {
     const ctx = freshLoad({ enabled: true, extendedPool: realPool });
     await settle();
-    for (const grade of [1, 2, 3, 8, 9, 12]) {
+    for (const grade of [1, 2, 8, 9, 12]) {
       const pool = ctx.getPoolQuestions(grade, []);
-      expect(pool.some(q => q._source === 'gsm8k')).toBe(false);
+      expect(pool.some(q => q._source === 'gsm8k' || q._source === 'edumath')).toBe(false);
     }
+  });
+
+  test('grade 3 surfaces edumath extended-pool questions but no gsm8k ones', async () => {
+    const ctx = freshLoad({ enabled: true, extendedPool: realPool });
+    await settle();
+    const pool = ctx.getPoolQuestions(3, []);
+    expect(pool.some(q => q._source === 'edumath')).toBe(true);
+    expect(pool.some(q => q._source === 'gsm8k')).toBe(false);
   });
 
   test('extended-pool questions surface under their mapped practice topics', async () => {

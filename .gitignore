@@ -13,3 +13,16 @@ repair_quizzes.sql
 # pilot_excluded.json) are committed.
 tools/word-problems/output/assessed_records.jsonl
 tools/word-problems/output/candidates.jsonl
+
+# EDUMATH pilot (see tools/edumath-pilot/README.md): the raw upstream CSV is
+# a large external file, not needed in git (re-download it per the README's
+# "Reproducing this pipeline" instructions and verify against the recorded
+# SHA-256). Full per-record dumps are regenerable; the reviewed shortlist and
+# exclusion list are committed.
+tools/edumath-pilot/source/annotated_data.csv
+tools/edumath-pilot/output/assessed_records.jsonl
+tools/edumath-pilot/output/candidates.jsonl
+tools/edumath-pilot/output/edumath_all_questions.md
+
+# local scratch from the EDUMATH pilot work
+.tmp_edumath/
