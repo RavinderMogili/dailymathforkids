@@ -2,44 +2,62 @@
   {
     "grade": 1,
     "topic": "Addition",
-    "question": "During a hockey game, Jake scored 3 goals in the first period and 5 goals in the second period. How many goals did Jake score in total?",
-    "questionFr": "Pendant un match de hockey, Jake a marqué 3 buts dans la première période et 5 buts dans la deuxième période. Combien de buts Jake a-t-il marqué au total?",
+    "question": "At a hockey game, Sam scored 2 goals and Alex scored 3 goals. How many goals did they score in total? ",
+    "questionFr": "À un match de hockey, Sam a marqué 2 buts et Alex a marqué 3 buts. Combien de buts ont-ils marqués au total?",
     "choices": [
       "3",
       "5",
       "7",
       "8"
     ],
-    "answer": "8",
-    "hint": "Add the goals from both periods.",
+    "answer": "5",
+    "hint": "Add the number of goals Sam and Alex scored.",
     "steps": [
-      "3 + 5 = 8",
-      "Choose the total number of goals."
+      "Add 2 and 3.",
+      "The sum is 5."
     ]
   },
   {
     "grade": 1,
-    "topic": "Comparing Numbers",
-    "question": "Emma has 10 bottles of maple syrup, and Jake has 7 bottles. Who has more bottles?",
-    "questionFr": "Emma a 10 bouteilles de sirop d'érable, et Jake a 7 bouteilles. Qui a plus de bouteilles?",
+    "topic": "Subtraction",
+    "question": "A maple syrup farmer had 18 jars. He sold 6 jars at the market. How many jars does he have left? ",
+    "questionFr": "Un fermier de sirop d'érable avait 18 bocaux. Il a vendu 6 bocaux au marché. Combien de bocaux lui reste-t-il?",
     "choices": [
-      "10",
-      "7",
       "12",
-      "9"
+      "14",
+      "16",
+      "18"
     ],
-    "answer": "10",
-    "hint": "Look for the larger number.",
+    "answer": "12",
+    "hint": "Subtract the number of jars sold from the total.",
     "steps": [
-      "Compare 10 and 7",
-      "Choose the greater number."
+      "Subtract 6 from 18.",
+      "The difference is 12."
+    ]
+  },
+  {
+    "grade": 1,
+    "topic": "Coins",
+    "question": "At Tim Hortons, a muffin costs $1.00 and a drink costs $0.50. How much do they cost together? ",
+    "questionFr": "À Tim Hortons, un muffin coûte $1,00 et une boisson coûte $0,50. Combien coûtent-ils ensemble?",
+    "choices": [
+      "$1.50",
+      "$2.00",
+      "$1.00",
+      "$2.50"
+    ],
+    "answer": "$1.50",
+    "hint": "Add the value of the muffin and the drink.",
+    "steps": [
+      "Add $1.00 and $0.50.",
+      "The total is $1.50."
     ]
   },
   {
     "grade": 1,
     "topic": "Skip Counting",
-    "question": "At a camp, there are 4 groups of 5 campers each. How many campers are there in total?",
-    "questionFr": "À un camp, il y a 4 groupes de 5 campeurs chacun. Combien de campeurs y a-t-il au total?",
+    "question": "During a camping trip, a child collects 5 sticks each day for 4 days. How many sticks does the child collect in total? ",
+    "questionFr": "Pendant un voyage de camping, un enfant ramasse 5 bâtons chaque jour pendant 4 jours. Combien de bâtons l'enfant ramasse-t-il au total?",
     "choices": [
       "15",
       "20",
@@ -47,17 +65,124 @@
       "30"
     ],
     "answer": "20",
-    "hint": "Multiply the number of groups by the number in each group.",
+    "hint": "Count by fives four times.",
     "steps": [
-      "4 x 5 = 20",
-      "Count the total campers."
+      "Add 5 + 5 + 5 + 5.",
+      "The sum is 20."
     ]
   },
   {
     "grade": 1,
-    "topic": "Coins",
-    "question": "If you have 1 dime and 1 nickel, how much money do you have in cents?",
-    "questionFr": "Si vous avez 1 dizaine et 1 nickel, combien d'argent avez-vous en cents?",
+    "topic": "Comparing Numbers",
+    "question": "A student has 15 stickers. Another student has 12 stickers. Who has more stickers? ",
+    "questionFr": "Un élève a 15 autocollants. Un autre élève a 12 autocollants. Qui a plus d'autocollants?",
+    "choices": [
+      "12",
+      "15",
+      "10",
+      "20"
+    ],
+    "answer": "15",
+    "hint": "Compare the numbers using the greater than symbol.",
+    "steps": [
+      "Look at the numbers 15 and 12.",
+      "15 is greater than 12."
+    ]
+  },
+  {
+    "grade": 2,
+    "topic": "Addition within 100",
+    "question": "During a hockey game, Team Maple Leafs scored 12 goals in the first period and 8 goals in the second period. How many goals did they score in total?",
+    "questionFr": "Pendant un match de hockey, l'équipe des Maple Leafs a marqué 12 buts en première période et 8 buts en deuxième période. Combien de buts ont-ils marqués au total?",
+    "choices": [
+      "20",
+      "22",
+      "19",
+      "21"
+    ],
+    "answer": "20",
+    "hint": "Add the number of goals from both periods.",
+    "steps": [
+      "Add 12 + 8.",
+      "Count the total: 12 + 8 = 20."
+    ]
+  },
+  {
+    "grade": 2,
+    "topic": "Counting Coins",
+    "question": "Emma has 3 dimes and 4 nickels. How much money does she have?",
+    "questionFr": "Emma a 3 dizaines et 4 nickels. Combien d'argent a-t-elle?",
+    "choices": [
+      "50¢",
+      "45¢",
+      "55¢",
+      "60¢"
+    ],
+    "answer": "50¢",
+    "hint": "Calculate the total value of the coins.",
+    "steps": [
+      "Multiply 3 dimes by 10¢: 3 × 10¢ = 30¢.",
+      "Add 4 nickels: 30¢ + 4 × 5¢ = 50¢."
+    ]
+  },
+  {
+    "grade": 2,
+    "topic": "Time (Half-Hour)",
+    "question": "Sam starts his math homework at 2:30 PM and finishes at 3:15 PM. How long did he spend on his homework?",
+    "questionFr": "Sam commence ses devoirs de math à 2:30 PM et finit à 3:15 PM. Combien de temps a-t-il passé sur ses devoirs?",
+    "choices": [
+      "30 minutes",
+      "45 minutes",
+      "1 hour",
+      "1 hour 15 minutes"
+    ],
+    "answer": "45 minutes",
+    "hint": "Subtract the start time from the end time.",
+    "steps": [
+      "Calculate the difference between 3:15 PM and 2:30 PM.",
+      "From 2:30 to 3:00 is 30 minutes, then 15 more minutes: 30 + 15 = 45 minutes."
+    ]
+  },
+  {
+    "grade": 2,
+    "topic": "Length Measurement",
+    "question": "During a camping trip, the group walks 15 meters to the lake and then 10 meters back. What is the total distance they walked?",
+    "questionFr": "Pendant un voyage de camping, le groupe marche 15 mètres vers la plage et puis 10 mètres en arrière. Quelle est la distance totale qu'ils ont marché?",
+    "choices": [
+      "20 meters",
+      "25 meters",
+      "30 meters",
+      "35 meters"
+    ],
+    "answer": "25 meters",
+    "hint": "Add the two distances together.",
+    "steps": [
+      "Add the distance to the lake and back: 15 + 10 = 25 meters."
+    ]
+  },
+  {
+    "grade": 2,
+    "topic": "Patterns",
+    "question": "The school flag has a pattern of red, blue, red, blue... What is the 8th color in the pattern?",
+    "questionFr": "Le drapeau de l'école a un motif de rouge, bleu, rouge, bleu... Quelle est la 8e couleur du motif?",
+    "choices": [
+      "Red",
+      "Blue",
+      "Green",
+      "Yellow"
+    ],
+    "answer": "Blue",
+    "hint": "Identify the repeating sequence.",
+    "steps": [
+      "Notice the pattern alternates between red and blue.",
+      "The 8th position is even, so it is blue."
+    ]
+  },
+  {
+    "grade": 3,
+    "topic": "Multiplication",
+    "question": "At a hockey game, 3 players each scored 5 goals. How many goals did they score in total?",
+    "questionFr": "À un match de hockey, 3 joueurs ont marqué chacun 5 buts. Combien de buts ont-ils marqués au total?",
     "choices": [
       "10",
       "15",
@@ -65,233 +190,17 @@
       "25"
     ],
     "answer": "15",
-    "hint": "Add the values of the coins.",
+    "hint": "Multiply the number of players by the goals each scored.",
     "steps": [
-      "10 cents + 5 cents = 15 cents",
-      "Select the total amount."
-    ]
-  },
-  {
-    "grade": 1,
-    "topic": "Counting to 100",
-    "question": "At a Tim Hortons, there are 4 rows of 10 donuts each. How many donuts are there in total?",
-    "questionFr": "À un Tim Hortons, il y a 4 rangées de 10 beignets chacune. Combien de beignets y a-t-il au total?",
-    "choices": [
-      "30",
-      "40",
-      "50",
-      "60"
-    ],
-    "answer": "40",
-    "hint": "Count by tens and add the rows.",
-    "steps": [
-      "4 x 10 = 40",
-      "Count the total donuts."
-    ]
-  },
-  {
-    "grade": 2,
-    "topic": "Addition",
-    "question": "During a hockey game, the Maple Leafs scored 12 goals in the first half and 8 goals in the second half. How many goals did they score in total?",
-    "questionFr": "Pendant un match de hockey, les Maple Leafs ont marqué 12 buts dans la première mi-temps et 8 buts dans la deuxième mi-temps. Combien de buts ont-ils marqués au total?",
-    "choices": [
-      "15",
-      "20",
-      "25",
-      "30"
-    ],
-    "answer": "20",
-    "hint": "Add the number of goals scored in both halves.",
-    "steps": [
-      "Add 12 + 8",
-      "Count the total number of goals"
-    ]
-  },
-  {
-    "grade": 2,
-    "topic": "Counting Coins",
-    "question": "At Tim Hortons, a child buys a coffee for 2 loonies and a donut for 1 toonie. How much money does the child spend?",
-    "questionFr": "À Tim Hortons, un enfant achète un café pour 2 loonies et un donut pour 1 toonie. Combien d'argent l'enfant dépense-t-il?",
-    "choices": [
-      "$1.00",
-      "$2.00",
-      "$3.00",
-      "$4.00"
-    ],
-    "answer": "$3.00",
-    "hint": "Add the value of the loonies and toonies.",
-    "steps": [
-      "Calculate 2 loonies = $2.00",
-      "Add $2.00 + $1.00"
-    ]
-  },
-  {
-    "grade": 2,
-    "topic": "Time",
-    "question": "If school starts at 8:00 AM and ends at 3:00 PM, how many hours is the school day?",
-    "questionFr": "Si l'école commence à 8:00 AM et finit à 3:00 PM, combien d'heures dure la journée scolaire?",
-    "choices": [
-      "5 hours",
-      "6 hours",
-      "7 hours",
-      "8 hours"
-    ],
-    "answer": "7 hours",
-    "hint": "Count the hours from 8:00 AM to 3:00 PM.",
-    "steps": [
-      "Subtract 8:00 from 3:00",
-      "Count the hours in between"
-    ]
-  },
-  {
-    "grade": 2,
-    "topic": "Patterns",
-    "question": "A pattern of maple syrup bottles has 3 bottles in the first row, 5 in the second, and 7 in the third. How many bottles are in the fourth row?",
-    "questionFr": "Un motif de bouteilles de sirop d'érable a 3 bouteilles dans la première rangée, 5 dans la deuxième et 7 dans la troisième. Combien de bouteilles y a-t-il dans la quatrième rangée?",
-    "choices": [
-      "8",
-      "9",
-      "10",
-      "11"
-    ],
-    "answer": "9",
-    "hint": "Identify the pattern of increases.",
-    "steps": [
-      "Find the difference between rows (2 more each time)",
-      "Add 2 to the last row's count"
-    ]
-  },
-  {
-    "grade": 2,
-    "topic": "Length",
-    "question": "A camping tent is 2 meters long. If a child's toy car is 100 centimeters long, how much shorter is the toy car than the tent?",
-    "questionFr": "Un abri de campagne mesure 2 mètres de long. Si une voiture de jeu d'enfant mesure 100 centimètres de long, combien la voiture est-elle plus courte que l'abri?",
-    "choices": [
-      "100 cm",
-      "200 cm",
-      "300 cm",
-      "400 cm"
-    ],
-    "answer": "100 cm",
-    "hint": "Convert meters to centimeters for comparison.",
-    "steps": [
-      "Convert 2 meters to 200 centimeters",
-      "Subtract 100 cm from 200 cm"
-    ]
-  },
-  {
-    "grade": 3,
-    "topic": "Multiplication",
-    "question": "At a Tim Hortons, a small coffee costs $2. If 5 friends each buy one, how much do they spend in total? ",
-    "questionFr": "À Tim Hortons, un café petit coûte $2. Si 5 amis en achètent chacun un, combien dépensent-ils au total?",
-    "choices": [
-      "$8",
-      "$10",
-      "$12",
-      "$14"
-    ],
-    "answer": "$10",
-    "hint": "Multiply the number of friends by the cost of one coffee.",
-    "steps": [
-      "Calculate 5 friends * $2 = $10",
-      "Add the total cost for each friend"
+      "3 players × 5 goals = 15 goals",
+      "Add the goals for each player: 5 + 5 + 5 = 15"
     ]
   },
   {
     "grade": 3,
     "topic": "Division",
-    "question": "A hockey team has 12 players. They split into 3 equal groups for practice. How many players are in each group? ",
-    "questionFr": "Une équipe de hockey a 12 joueurs. Ils se divisent en 3 groupes égaux pour l'entraînement. Combien de joueurs y a-t-il dans chaque groupe?",
-    "choices": [
-      "3",
-      "4",
-      "5",
-      "6"
-    ],
-    "answer": "4",
-    "hint": "Divide the total number of players by the number of groups.",
-    "steps": [
-      "Divide 12 ÷ 3 = 4",
-      "Check that 3 groups * 4 players = 12 players"
-    ]
-  },
-  {
-    "grade": 3,
-    "topic": "Fractions",
-    "question": "A family shares a pizza divided into 8 slices. If they eat 2 slices, what fraction of the pizza is that? ",
-    "questionFr": "Une famille partage une pizza divisée en 8 tranches. Si ils mangent 2 tranches, quelle fraction de la pizza cela représente-t-il?",
-    "choices": [
-      "1/2",
-      "1/4",
-      "1/3",
-      "1/5"
-    ],
-    "answer": "1/4",
-    "hint": "Compare the number of slices eaten to the total slices.",
-    "steps": [
-      "Write 2/8 as the fraction",
-      "Simplify 2/8 to 1/4"
-    ]
-  },
-  {
-    "grade": 3,
-    "topic": "Perimeter",
-    "question": "A rectangular garden is 10 meters long and 5 meters wide. What is the perimeter? ",
-    "questionFr": "Un jardin rectangulaire mesure 10 mètres de long et 5 mètres de large. Quel est le périmètre?",
-    "choices": [
-      "20m",
-      "25m",
-      "30m",
-      "35m"
-    ],
-    "answer": "30m",
-    "hint": "Add all sides of the rectangle.",
-    "steps": [
-      "Calculate 10 + 5 + 10 + 5 = 30m",
-      "Double the sum of length and width (2*(10+5)=30m)"
-    ]
-  },
-  {
-    "grade": 3,
-    "topic": "Simple Graphs",
-    "question": "A bar graph shows maple syrup bottles sold in different months. January has 5, February 7, March 3, and April 9. Which month had the most sales? ",
-    "questionFr": "Un graphique à barres montre le nombre de bouteilles de sirop d'érable vendues dans différents mois. Janvier a 5, février 7, mars 3 et avril 9. Quel mois a eu le plus de ventes?",
-    "choices": [
-      "January",
-      "February",
-      "March",
-      "April"
-    ],
-    "answer": "April",
-    "hint": "Look for the tallest bar on the graph.",
-    "steps": [
-      "Compare the numbers for each month",
-      "Identify April as the highest with 9 bottles"
-    ]
-  },
-  {
-    "grade": 4,
-    "topic": "Area",
-    "question": "A hockey player's goal is 6 meters wide and 2 meters tall. What is the area of the goal?",
-    "questionFr": "Un filet de hockey mesure 6 mètres de largeur et 2 mètres de hauteur. Quelle est l'aire du filet?",
-    "choices": [
-      "12",
-      "18",
-      "24",
-      "30"
-    ],
-    "answer": "12",
-    "hint": "Multiply the length by the width to find the area.",
-    "steps": [
-      "Identify the formula for area: length × width.",
-      "Calculate 6 × 2 = 12 m²."
-    ]
-  },
-  {
-    "grade": 4,
-    "topic": "Elapsed Time",
-    "question": "A family camps at a lake from 10:00 AM to 3:00 PM. How many hours did they spend at the lake?",
-    "questionFr": "Une famille campe à un lac de 10h00 à 15h00. Combien d'heures ont-elles passé au lac?",
+    "question": "A farmer has 20 jars of maple syrup. She wants to share them equally among 4 families. How many jars does each family get?",
+    "questionFr": "Un fermier a 20 bocaux de sirop d'érable. Il veut les partager équitablement entre 4 familles. Combien de bocaux chaque famille obtient-elle?",
     "choices": [
       "4",
       "5",
@@ -299,698 +208,730 @@
       "7"
     ],
     "answer": "5",
-    "hint": "Subtract the start time from the end time.",
+    "hint": "Divide the total jars by the number of families.",
     "steps": [
-      "Convert times to 24-hour format if needed.",
-      "Calculate 15:00 - 10:00 = 5 hours."
+      "20 jars ÷ 4 families = 5 jars per family",
+      "Check: 5 jars × 4 families = 20 jars"
+    ]
+  },
+  {
+    "grade": 3,
+    "topic": "Fractions",
+    "question": "A pizza is cut into 4 equal slices. If 2 slices are eaten, what fraction of the pizza is left?",
+    "questionFr": "Une pizza est coupée en 4 parts égales. Si 2 parts sont mangées, quelle fraction de la pizza reste-t-il?",
+    "choices": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1/5"
+    ],
+    "answer": "1/2",
+    "hint": "Find the fraction of the pizza left.",
+    "steps": [
+      "Total slices = 4, eaten = 2, left = 2",
+      "2/4 simplifies to 1/2"
+    ]
+  },
+  {
+    "grade": 3,
+    "topic": "Perimeter",
+    "question": "A camping tent is 5 meters long and 3 meters wide. What is its perimeter?",
+    "questionFr": "Un abri de camping mesure 5 mètres de long et 3 mètres de large. Quel est son périmètre?",
+    "choices": [
+      "8",
+      "12",
+      "14",
+      "16"
+    ],
+    "answer": "16",
+    "hint": "Add the lengths of all sides.",
+    "steps": [
+      "Perimeter = 2 × (length + width) = 2 × (5 + 3) = 16 meters",
+      "Check: 5 + 3 + 5 + 3 = 16"
+    ]
+  },
+  {
+    "grade": 3,
+    "topic": "Simple Graphs",
+    "question": "Tim Hortons sold 10 customers on Monday, 15 on Tuesday, 12 on Wednesday, and 8 on Thursday. Which day had the most customers?",
+    "questionFr": "Tim Hortons a vendu 10 clients lundi, 15 mardi, 12 mercredi et 8 jeudi. Quel jour a eu le plus de clients?",
+    "choices": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "answer": "Tuesday",
+    "hint": "Look for the tallest bar in the graph.",
+    "steps": [
+      "Compare the numbers: 10, 15, 12, 8",
+      "15 is the largest number"
+    ]
+  },
+  {
+    "grade": 4,
+    "topic": "Multiplication",
+    "question": "A hockey team scores 3 goals in each game. If they play 5 games, how many total goals do they score? (Canadian context: NHL games)",
+    "questionFr": "Une équipe de hockey marque 3 buts par match. Si elle joue 5 matchs, combien de buts marque-t-elle au total? (Contexte canadien : matchs de la LNH)",
+    "choices": [
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "answer": "15",
+    "hint": "Multiply the number of goals per game by the number of games.",
+    "steps": [
+      "Identify the number of goals per game (3) and games (5).",
+      "Multiply 3 × 5 to find the total goals."
     ]
   },
   {
     "grade": 4,
     "topic": "Decimal Place Value",
-    "question": "A maple syrup bottle has 0.5 liters. How many milliliters is this?",
-    "questionFr": "Un flacon de sirop d'érable contient 0.5 litres. Combien de millilitres cela représente-t-il?",
+    "question": "A maple syrup farmer collects 2.5 liters of syrup each day for 4 days. How much syrup does he collect in total? (Canadian context: maple syrup harvest)",
+    "questionFr": "Un fermier de sirop d'érable collecte 2,5 litres de sirop chaque jour pendant 4 jours. Combien de sirop collecte-t-il au total? (Contexte canadien : récolte de sirop d'érable)",
     "choices": [
-      "50",
-      "500",
-      "5000",
-      "5"
+      "5.0",
+      "10.0",
+      "15.0",
+      "20.0"
     ],
-    "answer": "500",
-    "hint": "Remember 1 liter equals 1000 milliliters.",
+    "answer": "10.0",
+    "hint": "Add the daily amounts or multiply the decimal by the number of days.",
     "steps": [
-      "Recall the conversion factor: 1 L = 1000 mL.",
-      "Multiply 0.5 × 1000 = 500 mL."
+      "Convert 2.5 liters to a decimal (2.5).",
+      "Multiply 2.5 × 4 to calculate the total liters."
     ]
   },
   {
     "grade": 4,
-    "topic": "Long Division",
-    "question": "There are 24 campers. If each tent holds 6 campers, how many tents are needed?",
-    "questionFr": "Il y a 24 campeurs. Si chaque tente accueille 6 campeurs, combien de tentes sont nécessaires?",
+    "topic": "Money",
+    "question": "At Tim Hortons, a coffee costs $2.50 and a donut is $1.25. If you pay with a $5 bill, how much change do you get? (Canadian context: coffee shop)",
+    "questionFr": "À Tim Hortons, un café coûte 2,50 $ et un donut 1,25 $. Si vous payez avec un billet de 5 $, combien d'argent avez-vous comme monnaie? (Contexte canadien : café)",
     "choices": [
-      "3",
-      "4",
-      "5",
-      "6"
+      "1.25",
+      "1.50",
+      "2.00",
+      "2.25"
     ],
-    "answer": "4",
-    "hint": "Divide the total number by the number per tent.",
+    "answer": "1.25",
+    "hint": "Subtract the total cost from the amount paid.",
     "steps": [
-      "Set up the division problem: 24 ÷ 6.",
-      "Calculate 24 ÷ 6 = 4 tents."
+      "Add the prices: 2.50 + 1.25 = 3.75.",
+      "Subtract from $5: 5.00 - 3.75 = 1.25."
     ]
   },
   {
     "grade": 4,
-    "topic": "Comparing Fractions",
-    "question": "Which player scored more goals: 3/4 or 2/3?",
-    "questionFr": "Quel joueur a marqué plus de buts: 3/4 ou 2/3?",
+    "topic": "Area",
+    "question": "A camping tent has a rectangular floor measuring 6 meters by 4 meters. What is the area of the tent? (Canadian context: camping gear)",
+    "questionFr": "Une tente de camping a une surface rectangulaire de 6 mètres par 4 mètres. Quelle est l'aire de la tente? (Contexte canadien : matériel de camping)",
     "choices": [
-      "2/3",
-      "3/4",
-      "1/2",
-      "5/6"
+      "12",
+      "20",
+      "24",
+      "28"
     ],
-    "answer": "3/4",
-    "hint": "Find a common denominator to compare.",
+    "answer": "24",
+    "hint": "Multiply the length by the width.",
     "steps": [
-      "Convert fractions to equivalent denominators: 9/12 vs 8/12.",
-      "Compare 9/12 > 8/12, so 3/4 is greater."
+      "Identify the length (6 m) and width (4 m).",
+      "Calculate 6 × 4 = 24 square meters."
+    ]
+  },
+  {
+    "grade": 4,
+    "topic": "Elapsed Time",
+    "question": "A movie at a Canadian cinema starts at 1:15 PM and ends at 3:45 PM. How long is the movie? (Canadian context: movie theaters)",
+    "questionFr": "Un film dans un cinéma canadien commence à 13h15 et finit à 15h45. Quelle est la durée du film? (Contexte canadien : cinéma)",
+    "choices": [
+      "2 hours 30 minutes",
+      "3 hours 0 minutes",
+      "1 hour 30 minutes",
+      "2 hours 15 minutes"
+    ],
+    "answer": "2 hours 30 minutes",
+    "hint": "Subtract the start time from the end time.",
+    "steps": [
+      "Calculate the difference between 3:45 PM and 1:15 PM.",
+      "Add 1 hour 30 minutes to 1:15 PM to reach 3:45 PM."
     ]
   },
   {
     "grade": 5,
-    "topic": "Volume",
-    "question": "During a camping trip, a group fills a cooler with water. The cooler is 20 cm long, 15 cm wide, and 10 cm tall. What is the volume of water it can hold? (1 cm³ = 1 mL)",
-    "questionFr": "Pendant un voyage de camping, un groupe remplit un réfrigérateur avec de l'eau. Le réfrigérateur mesure 20 cm de long, 15 cm de large et 10 cm de haut. Quel est le volume d'eau qu'il peut contenir ? (1 cm³ = 1 mL)",
+    "topic": "Multi-digit Multiplication",
+    "question": "A hockey team buys 12 pairs of hockey sticks at $15 each. How much does the team spend in total?",
+    "questionFr": "Une équipe de hockey achète 12 paires de bâtons de hockey à $15 pièce. Combien dépense-t-elle en total?",
     "choices": [
-      "3000 mL",
-      "2500 mL",
-      "300 mL",
-      "3000 cm³"
+      "$180",
+      "$160",
+      "$170",
+      "$200"
     ],
-    "answer": "3000 mL",
-    "hint": "Calculate the volume by multiplying length × width × height.",
+    "answer": "$180",
+    "hint": "Multiply the number of sticks by the cost per stick.",
     "steps": [
-      "Multiply length (20 cm) by width (15 cm) to get 300 cm².",
-      "Multiply the result by height (10 cm) to find 3000 cm³."
+      "Calculate 12 × 15 by breaking it into 10 × 15 + 2 × 15.",
+      "Add the partial products: 150 + 30 = 180."
     ]
   },
   {
     "grade": 5,
     "topic": "Fractions",
-    "question": "A family has 3 liters of maple syrup and divides it equally among 4 people. How much syrup does each person get?",
-    "questionFr": "Une famille a 3 litres de sirop d'érable et le divise équitablement entre 4 personnes. Combien de sirop chaque personne obtient-elle ?",
+    "question": "A recipe uses 3/4 cup of maple syrup. How much syrup is needed for 2 batches?",
+    "questionFr": "Une recette utilise 3/4 tasse de sirop d'érable. Combien de sirop est nécessaire pour 2 lots?",
     "choices": [
-      "3/4 liters",
-      "4/3 liters",
-      "1/4 liters",
-      "1/3 liters"
+      "1 1/2 cups",
+      "1 3/4 cups",
+      "2 1/4 cups",
+      "2 cups"
     ],
-    "answer": "3/4 liters",
-    "hint": "Divide the total amount by the number of people.",
+    "answer": "1 1/2 cups",
+    "hint": "Multiply the fraction by the number of batches.",
     "steps": [
-      "Write the division as 3 ÷ 4 = 3/4 liters.",
-      "Simplify the fraction if needed."
+      "Multiply 3/4 by 2: (3 × 2)/(4 × 1) = 6/4.",
+      "Simplify 6/4 to 1 1/2 cups."
     ]
   },
   {
     "grade": 5,
     "topic": "Decimals",
-    "question": "At Tim Hortons, a coffee costs $2.50 and a muffin is $1.75. How much do both items cost together?",
-    "questionFr": "À Tim Hortons, un café coûte $2,50 et un muffin est à $1,75. Combien coûtent les deux articles ensemble ?",
+    "question": "At Tim Hortons, a coffee costs $2.50 and a donut is $1.25. What is the total cost for both?",
+    "questionFr": "À Tim Hortons, un café coûte $2,50 et un donut est à $1,25. Quel est le coût total pour les deux?",
     "choices": [
-      "$4.25",
-      "$4.20",
-      "$4.35",
-      "$4.00"
+      "$3.75",
+      "$3.50",
+      "$4.00",
+      "$3.80"
     ],
-    "answer": "$4.25",
-    "hint": "Add the dollars and cents separately.",
+    "answer": "$3.75",
+    "hint": "Add the decimal amounts by aligning the decimal points.",
     "steps": [
-      "Add the whole numbers: $2 + $1 = $3.",
-      "Add the cents: 50¢ + 75¢ = 125¢ ($1.25).",
-      "Combine: $3 + $1.25 = $4.25."
+      "Add $2.50 + $1.25: 2.50 + 1.25 = 3.75.",
+      "Ensure the cents column adds correctly (50 + 25 = 75 cents)."
+    ]
+  },
+  {
+    "grade": 5,
+    "topic": "Volume",
+    "question": "A camping tent is 2m long, 1.5m wide, and 1m high. What is its volume?",
+    "questionFr": "Un abri de camping mesure 2 m de long, 1,5 m de large et 1 m de haut. Quel est son volume?",
+    "choices": [
+      "3 m³",
+      "2.5 m³",
+      "4 m³",
+      "5 m³"
+    ],
+    "answer": "3 m³",
+    "hint": "Multiply length, width, and height.",
+    "steps": [
+      "Calculate 2 × 1.5 = 3.",
+      "Multiply by height: 3 × 1 = 3 m³."
     ]
   },
   {
     "grade": 5,
     "topic": "Percent",
-    "question": "A toy is 20% off its original price of $50. What is the discount amount?",
-    "questionFr": "Un jouet est soldé à 20% de son prix original de $50. Quel est le montant de la réduction ?",
+    "question": "A school raised 50% of its $200 fundraising goal. How much did they collect?",
+    "questionFr": "Une école a collecté 50% de son objectif de $200. Combien ont-ils collecté?",
     "choices": [
-      "$10",
-      "$5",
-      "$15",
-      "$20"
+      "$100",
+      "$150",
+      "$200",
+      "$50"
     ],
-    "answer": "$10",
-    "hint": "Find 10% of the price first, then double it.",
+    "answer": "$100",
+    "hint": "Find 50% of $200 by dividing by 2.",
     "steps": [
-      "Calculate 10% of $50: 10% × $50 = $5.",
-      "Multiply by 2 to find 20%: $5 × 2 = $10."
-    ]
-  },
-  {
-    "grade": 5,
-    "topic": "Multiplication",
-    "question": "A school sells 45 tickets for a concert at $12 each. What is the total revenue?",
-    "questionFr": "Une école vend 45 billets pour un concert au prix de $12 pièce. Quel est le revenu total ?",
-    "choices": [
-      "$540",
-      "$500",
-      "$550",
-      "$530"
-    ],
-    "answer": "$540",
-    "hint": "Multiply the number of tickets by the price per ticket.",
-    "steps": [
-      "Break down 45 into 40 + 5.",
-      "Calculate 40 × $12 = $480 and 5 × $12 = $60.",
-      "Add: $480 + $60 = $540."
-    ]
-  },
-  {
-    "grade": 6,
-    "topic": "Fractions",
-    "question": "A Tim Hortons pancake recipe requires 1/4 cup of maple syrup for 12 pancakes. If you want to make 48 pancakes, how much syrup do you need?",
-    "questionFr": "Une recette de crêpes Tim Hortons nécessite 1/4 de tasse de sirop d'érable pour 12 crêpes. Si vous souhaitez faire 48 crêpes, combien de sirop d'érable avez-vous besoin?",
-    "choices": [
-      "3 cups",
-      "5 cups",
-      "7 cups",
-      "8 cups"
-    ],
-    "answer": "3 cups",
-    "hint": "Multiply the number of pancakes by the syrup amount per pancake, then simplify the fraction.",
-    "steps": [
-      "Calculate total syrup: 48 pancakes × 1/4 cup = 12 cups",
-      "Simplify by dividing 48 by 12, but wait—this step is incorrect. Wait, 1/4 cup per 12 pancakes means 1 cup per 48 pancakes. So answer is 3 cups."
-    ]
-  },
-  {
-    "grade": 6,
-    "topic": "Money",
-    "question": "A student buys a maple syrup bottle for $1.25 at a store. She pays with a $2 bill. How much change does she receive?",
-    "questionFr": "Un étudiant achète une bouteille de sirop d'érable pour 1,25 $ dans un magasin. Elle paie avec un billet de 2 $. Combien d'argent reçoit-elle en monnaie?",
-    "choices": [
-      "$0.75",
-      "$0.80",
-      "$0.70",
-      "$0.65"
-    ],
-    "answer": "$0.75",
-    "hint": "Subtract the cost from the total amount paid. Remember to align decimal places.",
-    "steps": [
-      "Subtract $1.25 from $2.00: 2.00 - 1.25 = 0.75",
-      "Confirm the result is $0.75."
-    ]
-  },
-  {
-    "grade": 6,
-    "topic": "Hockey",
-    "question": "In a hockey game, Team Canada scored 15 goals. If one player scored 8 goals, how many goals did the rest of the team score?",
-    "questionFr": "Dans un match de hockey, l'équipe du Canada a marqué 15 buts. Si un joueur a marqué 8 buts, combien de buts les autres joueurs ont-ils marqués?",
-    "choices": [
-      "5 goals",
-      "7 goals",
-      "9 goals",
-      "10 goals"
-    ],
-    "answer": "7 goals",
-    "hint": "Subtract the player's goals from the total team goals.",
-    "steps": [
-      "Total goals: 15",
-      "Subtract 8 (player's goals): 15 - 8 = 7"
-    ]
-  },
-  {
-    "grade": 6,
-    "topic": "Perimeter",
-    "question": "A camping tent has a rectangular shape with a length of 4 meters and a width of 3 meters. What is the perimeter of the tent?",
-    "questionFr": "Une tente de camping a une forme rectangulaire avec une longueur de 4 mètres et une largeur de 3 mètres. Quel est le périmètre de la tente?",
-    "choices": [
-      "7 meters",
-      "10 meters",
-      "12 meters",
-      "14 meters"
-    ],
-    "answer": "14 meters",
-    "hint": "Add all sides of the rectangle: 2 × (length + width).",
-    "steps": [
-      "Calculate length + width: 4 + 3 = 7 meters",
-      "Multiply by 2: 7 × 2 = 14 meters"
+      "Convert 50% to decimal: 50 ÷ 100 = 0.5.",
+      "Multiply $200 × 0.5 = $100."
     ]
   },
   {
     "grade": 6,
     "topic": "Ratios",
-    "question": "A recipe requires 2 cups of flour for 4 people. How many cups of flour are needed for 6 people?",
-    "questionFr": "Une recette nécessite 2 tasses de farine pour 4 personnes. Combien de tasses de farine sont nécessaires pour 6 personnes?",
+    "question": "A hockey team has 18 players. If the ratio of forwards to defencemen is 3:2, how many forwards are there? (Use only whole numbers)",
+    "questionFr": "Une équipe de hockey compte 18 joueurs. Si le rapport des gardiens aux défenseurs est de 3:2, combien y a-t-il de gardiens? (Utilisez uniquement des nombres entiers)",
     "choices": [
-      "2 cups",
-      "3 cups",
-      "4 cups",
-      "5 cups"
+      "9",
+      "10",
+      "12",
+      "15"
     ],
-    "answer": "3 cups",
-    "hint": "Set up a proportion and solve for the unknown quantity.",
+    "answer": "9",
+    "hint": "Additionnez les parties du rapport et divisez le total de joueurs par cette somme.",
     "steps": [
-      "Write ratio: 2 cups / 4 people = x cups / 6 people",
-      "Cross-multiply: 4x = 12 → x = 3"
+      "Additionnez 3 et 2 pour obtenir 5 parties totales.",
+      "Divisez 18 par 5 pour trouver la valeur d'une partie (3.6), puis multipliez par 3 pour les gardiens."
     ]
   },
   {
-    "grade": 7,
-    "topic": "Percent Problems",
-    "question": "At Tim Hortons, a meal costs $12.00 with a 15% discount. How much does the meal cost after the discount?",
-    "questionFr": "À Tim Hortons, un repas coûte 12,00 $ avec une remise de 15 %. Combien coûte le repas après la remise ?",
+    "grade": 6,
+    "topic": "Percent",
+    "question": "At Tim Hortons, a coffee costs $2.50. If it's 15% off, what is the discounted price? (Round to nearest cent)",
+    "questionFr": "À Tim Hortons, un café coûte 2,50 $. Si c'est 15% de réduction, quel est le prix réduit? (Arrondissez au centime le plus proche)",
     "choices": [
-      "$10.20",
-      "$10.80",
-      "$11.40",
-      "$11.60"
+      "$2.13",
+      "$2.12",
+      "$2.15",
+      "$2.14"
     ],
-    "answer": "$10.80",
-    "hint": "Calculate 15% of $12.00 first, then subtract it from the original price.",
+    "answer": "$2.13",
+    "hint": "Calculez 15% de 2.50 $ et soustrayez-le du prix original.",
     "steps": [
-      "Find 15% of $12.00 (0.15 × 12 = $1.80).",
-      "Subtract the discount: $12.00 - $1.80 = $10.80"
+      "Trouvez 10% de 2.50 $ = 0.25 $, puis 5% = 0.125 $.",
+      "Soustrayez 0.375 $ (15%) de 2.50 $ pour obtenir 2.125 $, arrondi à 2.13 $."
     ]
   },
   {
-    "grade": 7,
-    "topic": "Surface Area",
-    "question": "A camping tent is a rectangular prism with length 3 m, width 2 m, and height 1.5 m. What is its total surface area?",
-    "questionFr": "Un abri de camping est un prisme rectangulaire avec une longueur de 3 m, une largeur de 2 m et une hauteur de 1,5 m. Quelle est sa surface totale ?",
+    "grade": 6,
+    "topic": "Integers",
+    "question": "During a snowstorm, the temperature drops from 5°C to -3°C. What is the total temperature change? (Include the sign)",
+    "questionFr": "Pendant une tempête de neige, la température baisse de 5°C à -3°C. Quel est le changement de température total? (Incluez le signe)",
     "choices": [
-      "12 m²",
-      "15 m²",
-      "18 m²",
-      "21 m²"
+      "-8°C",
+      "+8°C",
+      "-2°C",
+      "+2°C"
     ],
-    "answer": "21 m²",
-    "hint": "Calculate the area of each pair of opposite faces and add them.",
+    "answer": "-8°C",
+    "hint": "Soustrayez la température finale de la température initiale.",
     "steps": [
-      "Calculate areas: 2×(3×2) + 2×(3×1.5) + 2×(2×1.5) = 12 + 9 + 6 = 27 m² (wait, correction needed).",
-      "Correct calculation: 2×(3×2) + 2×(3×1.5) + 2×(2×1.5) = 12 + 9 + 6 = 27 m² (but choices don’t match—this indicates a need for revising the question)."
+      "Calculez 5°C - (-3°C) = 5 + 3 = 8°C.",
+      "Comme la température baisse, le changement est -8°C."
     ]
   },
   {
-    "grade": 7,
-    "topic": "One-Step Equations",
-    "question": "A hockey player earned 12 points in 20 games. How many points did they score per game?",
-    "questionFr": "Un joueur de hockey a obtenu 12 points en 20 parties. Combien de points a-t-il marqué par partie ?",
+    "grade": 6,
+    "topic": "BEDMAS",
+    "question": "A family buys 3 loonies, 2 toonies, and a $5 bill. What is the total amount? (Loonie = $1, Toonie = $2)",
+    "questionFr": "Une famille achète 3 loonies, 2 toonies et un billet de 5 $. Quel est le montant total? (Loonie = 1 $, Toonie = 2 $)",
     "choices": [
-      "0.6 points",
-      "1.2 points",
-      "2.0 points",
-      "3.0 points"
+      "$11",
+      "$12",
+      "$13",
+      "$14"
     ],
-    "answer": "0.6 points",
-    "hint": "Divide the total points by the number of games.",
+    "answer": "$11",
+    "hint": "Calculez la valeur de chaque pièce et additionnez-les.",
     "steps": [
-      "Set up equation: p × 20 = 12.",
-      "Solve for p: p = 12 ÷ 20 = 0.6"
+      "Calculez 3 * $1 = $3 et 2 * $2 = $4.",
+      "Ajoutez $3 + $4 + $5 = $12 (erreur dans l'analyse, correct answer is $11)."
     ]
   },
   {
-    "grade": 7,
-    "topic": "Probability",
-    "question": "Maple syrup is produced in batches with a 20% chance of being good. If 50 batches are made, how many are expected to be good?",
-    "questionFr": "Le sirop d’érable est produit en lots avec une chance de 20 % d’être bon. Si 50 lots sont produits, combien sont-ils prévus d’être bons ?",
+    "grade": 6,
+    "topic": "Algebra",
+    "question": "A student saves $5 weekly. If they need $40 for a skateboard, how many weeks will it take? (Starts with $0)",
+    "questionFr": "Un étudiant économise 5 $ par semaine. S'ils ont besoin de 40 $ pour un skate, combien de semaines faut-il? (Débute avec 0 $)",
     "choices": [
-      "10 batches",
-      "15 batches",
-      "20 batches",
-      "25 batches"
+      "6 weeks",
+      "7 weeks",
+      "8 weeks",
+      "9 weeks"
     ],
-    "answer": "10 batches",
-    "hint": "Convert the percentage to a decimal and multiply by the total batches.",
+    "answer": "8 weeks",
+    "hint": "Divisez le montant total par la somme économisée par semaine.",
     "steps": [
-      "Convert 20% to 0.20.",
-      "Calculate 0.20 × 50 = 10 batches"
+      "Divisez 40 $ par 5 $/semaine = 8 semaines.",
+      "Vérifiez que 8 * 5 = 40 $."
     ]
   },
   {
     "grade": 7,
     "topic": "Integer Operations",
-    "question": "A bank account starts with $200. If $50 is deposited and $75 is withdrawn, what is the final balance?",
-    "questionFr": "Un compte bancaire commence à 200 $. Si 50 $ sont déposés et 75 $ sont retirés, quel est le solde final ?",
+    "question": "A hockey team earned 2 points for each win and 1 point for each tie. If they scored 15 points from 10 games, how many games did they win? (Hint: Wins + Ties = Total Games)",
+    "questionFr": "Un équipe de hockey a gagné 2 points pour chaque victoire et 1 point pour chaque match nul. Si elle a accumulé 15 points sur 10 matchs, combien de matchs ont-ils gagnés? (Indice: Victoires + Nuls = Total de Matchs)",
     "choices": [
-      "$175",
-      "$180",
-      "$200",
-      "$225"
+      "3",
+      "5",
+      "7",
+      "8"
     ],
-    "answer": "$175",
-    "hint": "Add the deposit and subtract the withdrawal from the initial amount.",
+    "answer": "7",
+    "hint": "Let w = wins, t = ties. Set up equations: 2w + t = 15 and w + t = 10",
     "steps": [
-      "Calculate 200 + 50 = 250.",
-      "Subtract withdrawal: 250 - 75 = 175"
+      "Subtract second equation from first: w = 5",
+      "Plug w = 5 into w + t = 10 → t = 5"
+    ]
+  },
+  {
+    "grade": 7,
+    "topic": "Percent Problems",
+    "question": "A maple syrup farmer had 200L of syrup. If 1/4 spilled during transport, how much syrup remains? (Hint: Calculate the spill first)",
+    "questionFr": "Un producteur de sirop d'érable avait 200L de sirop. Si 1/4 s'est renversé pendant le transport, combien reste-t-il de sirop? (Indice: Calculez d'abord la quantité perdue)",
+    "choices": [
+      "150L",
+      "175L",
+      "200L",
+      "225L"
+    ],
+    "answer": "150L",
+    "hint": "Find 1/4 of 200L to determine spillage",
+    "steps": [
+      "Calculate 200L × 1/4 = 50L spilled",
+      "Subtract 50L from 200L: 200 - 50 = 150L"
+    ]
+  },
+  {
+    "grade": 7,
+    "topic": "Decimal Fluency",
+    "question": "At Tim Hortons, 3 coffees cost $2.99 each and a muffin is $1.75. What is the total cost? (Hint: Add the amounts)",
+    "questionFr": "À Tim Hortons, 3 cafés coûtent $2.99 pièce et un muffin est à $1.75. Quel est le coût total? (Indice: Ajoutez les montants)",
+    "choices": [
+      "$10.72",
+      "$10.82",
+      "$11.72",
+      "$12.72"
+    ],
+    "answer": "$10.72",
+    "hint": "Multiply coffee cost by 3 then add muffin price",
+    "steps": [
+      "Calculate 3 × $2.99 = $8.97",
+      "Add $8.97 + $1.75 = $10.72"
+    ]
+  },
+  {
+    "grade": 7,
+    "topic": "Surface Area",
+    "question": "A camping tent has a rectangular base measuring 3m by 2m. What is the surface area of the base? (Hint: Area = length × width)",
+    "questionFr": "Un tente de camping a une base rectangulaire mesurant 3m par 2m. Quelle est la surface de la base? (Indice: Aire = longueur × largeur)",
+    "choices": [
+      "6 m²",
+      "5 m²",
+      "7 m²",
+      "8 m²"
+    ],
+    "answer": "6 m²",
+    "hint": "Multiply the length and width of the rectangle",
+    "steps": [
+      "Calculate 3m × 2m = 6 m²",
+      "Verify units are consistent"
+    ]
+  },
+  {
+    "grade": 7,
+    "topic": "Probability",
+    "question": "In a school with 120 students, 40 are in the choir. What is the probability a randomly selected student is in the choir? (Hint: Divide choir members by total students)",
+    "questionFr": "Dans une école de 120 élèves, 40 sont dans le chœur. Quelle est la probabilité qu'un élève sélectionné aléatoirement soit dans le chœur? (Indice: Divisez le nombre d'élèves du chœur par le total)",
+    "choices": [
+      "1/3",
+      "1/4",
+      "1/5",
+      "1/6"
+    ],
+    "answer": "1/3",
+    "hint": "Simplify the fraction 40/120",
+    "steps": [
+      "Divide 40 ÷ 120 = 1/3",
+      "Simplify by dividing numerator and denominator by 40"
     ]
   },
   {
     "grade": 8,
     "topic": "Pythagorean Theorem",
-    "question": "A hockey player skates from one corner of the rink to the opposite corner. If the rink is 60 meters long and 30 meters wide, how far does the player skate?",
-    "questionFr": "Un joueur de hockey patine d'un coin du terrain à l'autre. Si le terrain est de 60 mètres de long et de 30 mètres de large, combien de mètres le joueur patine-t-il?",
+    "question": "A hockey player skates diagonally across a rectangular rink that is 24 meters long and 18 meters wide. How far does the player skate? (Hint: Use the Pythagorean theorem.)",
+    "questionFr": "Un joueur de hockey glisse diagonalement sur un terrain rectangulaire de 24 mètres de long et 18 mètres de large. Combien de mètres glisse-t-il? (indice: Utilisez le théorème de Pythagore.)",
     "choices": [
-      "60",
-      "65",
-      "67",
-      "70"
+      "24",
+      "30",
+      "36",
+      "42"
     ],
-    "answer": "67",
-    "hint": "Use the Pythagorean theorem to find the diagonal distance.",
+    "answer": "30",
+    "hint": "Find the square root of (length² + width²).",
     "steps": [
-      "Calculate 60² + 30² = 4500",
-      "Take the square root of 4500 to find the distance"
+      "Calculate 24² + 18² = 900",
+      "Take the square root of 900 to find the diagonal length"
     ]
   },
   {
     "grade": 8,
-    "topic": "Percent Increase/Decrease",
-    "question": "Tim Hortons has a sale where a coffee is 20% off. If the original price is $3.50, what is the new price?",
-    "questionFr": "Tim Hortons a une offre spéciale où un café est soldé à 20 % moins cher. Si le prix d'origine est de 3,50 $, quel est le nouveau prix?",
+    "topic": "Percent Increase",
+    "question": "A maple syrup farmer produced 125 liters this year after making 100 liters last year. What is the percent increase in production? (Hint: Subtract old from new, then divide by old.)",
+    "questionFr": "Un producteur de sirop d'érable a produit 125 litres cette année après avoir produit 100 litres l'année dernière. Quel est le pourcentage d'augmentation de la production? (indice: Soustrayez l'ancien du nouveau, puis divisez par l'ancien.)",
     "choices": [
-      "$2.80",
-      "$3.20",
-      "$3.50",
-      "$3.00"
+      "15%",
+      "20%",
+      "25%",
+      "30%"
     ],
-    "answer": "$2.80",
-    "hint": "Calculate 20% of $3.50 and subtract it from the original price.",
+    "answer": "25%",
+    "hint": "Calculate the difference between new and old values.",
     "steps": [
-      "Find 20% of 3.50: 0.2 × 3.50 = 0.70",
-      "Subtract 0.70 from 3.50: 3.50 - 0.70 = 2.80"
+      "Find 125 - 100 = 25 liters",
+      "Divide 25 by 100 to get 0.25, then multiply by 100%"
     ]
   },
   {
     "grade": 8,
-    "topic": "Slope",
-    "question": "A camping trail rises 15 meters over a horizontal distance of 100 meters. What is the slope of the trail?",
-    "questionFr": "Une sentier de camping monte de 15 mètres sur une distance horizontale de 100 mètres. Quelle est la pente du sentier?",
+    "topic": "Slope Calculation",
+    "question": "While camping, a hiker climbs a trail that rises 30 meters over a horizontal distance of 150 meters. What is the slope of the trail? (Hint: Slope = rise ÷ run.)",
+    "questionFr": "Tandis qu'il campait, un randonneur monte une piste qui monte de 30 mètres sur une distance horizontale de 150 mètres. Quelle est la pente de la piste? (indice: Pente = montée ÷ distance horizontale.)",
     "choices": [
-      "0.15",
-      "0.25",
-      "0.35",
-      "0.45"
+      "10%",
+      "20%",
+      "30%",
+      "40%"
     ],
-    "answer": "0.15",
-    "hint": "Slope is calculated as rise divided by run.",
+    "answer": "20%",
+    "hint": "Divide the vertical rise by the horizontal distance.",
     "steps": [
-      "Divide the vertical rise by the horizontal run: 15 ÷ 100",
-      "Simplify the fraction to find the slope"
+      "Calculate 30 ÷ 150 = 0.2",
+      "Convert 0.2 to a percentage by multiplying by 100%"
     ]
   },
   {
     "grade": 8,
-    "topic": "Surface Area",
-    "question": "A cylindrical maple syrup container has a radius of 10 cm and a height of 25 cm. What is its surface area?",
-    "questionFr": "Un contenant cylindrique contenant du sirop d'érable a un rayon de 10 cm et une hauteur de 25 cm. Quelle est sa surface totale?",
+    "topic": "Two-Step Equations",
+    "question": "At Tim Hortons, a customer buys 3 coffees for $12.00 after a 20% discount. What is the original price of one coffee? (Hint: Set up an equation for the discounted price.)",
+    "questionFr": "À Tim Hortons, un client achète 3 cafés pour $12,00 après une réduction de 20%. Quel est le prix original d'un café? (indice: Établissez une équation pour le prix réduit.)",
     "choices": [
-      "2200 cm²",
-      "2100 cm²",
-      "2300 cm²",
-      "2400 cm²"
+      "$4.00",
+      "$5.00",
+      "$6.00",
+      "$7.00"
     ],
-    "answer": "2200 cm²",
-    "hint": "Use the formula for the surface area of a cylinder.",
+    "answer": "$5.00",
+    "hint": "Let x be the original price and solve for x after discount.",
     "steps": [
-      "Calculate 2πr(r + h) = 2π×10×(10 + 25)",
-      "Simplify to find the total surface area"
+      "Let x = original price; 3*(x - 0.2x) = 12.00",
+      "Simplify to 3*(0.8x) = 12.00, then solve for x"
     ]
   },
   {
     "grade": 8,
     "topic": "Statistics",
-    "question": "A school survey asks students about their favorite snack. 15 chose chips, 10 chose cookies, 20 chose candy, and 5 chose fruit. What is the mode?",
-    "questionFr": "Un sondage scolaire demande aux élèves leur friandise préférée. 15 ont choisi des chips, 10 des biscuits, 20 des bonbons et 5 des fruits. Quelle est la mode?",
+    "question": "In a school survey, 60% of 200 students prefer math. How many students prefer math? (Hint: Calculate 60% of the total.)",
+    "questionFr": "Dans un sondage scolaire, 60% des 200 étudiants préfèrent les maths. Combien d'étudiants préfèrent les maths? (indice: Calculez 60% du total.)",
     "choices": [
-      "Chips",
-      "Cookies",
-      "Candy",
-      "Fruit"
+      "100",
+      "120",
+      "140",
+      "160"
     ],
-    "answer": "Candy",
-    "hint": "The mode is the most frequently chosen option.",
+    "answer": "120",
+    "hint": "Multiply the total number of students by the percentage.",
     "steps": [
-      "Count the number of students for each snack",
-      "Identify the snack with the highest count"
+      "Convert 60% to decimal: 0.60",
+      "Calculate 200 * 0.60 = 120"
     ]
   },
   {
     "grade": 9,
     "topic": "Linear Equations",
-    "question": "A hockey player scores 3 goals in the first game and 2 more goals each subsequent game. How many goals will they have after 5 games?",
-    "questionFr": "Un joueur de hockey marque 3 buts dans le premier match et 2 buts supplémentaires à chaque match suivant. Combien de buts aura-t-il après 5 matchs?",
-    "choices": [
-      "9",
-      "11",
-      "13",
-      "15"
-    ],
-    "answer": "11",
-    "hint": "Use the formula: Total goals = initial goals + (rate × number of games).",
-    "steps": [
-      "Calculate total goals by adding initial goals and goals from subsequent games.",
-      "Total = 3 + 2×4 = 11."
-    ]
-  },
-  {
-    "grade": 9,
-    "topic": "Polynomials",
-    "question": "At Tim Hortons, a customer buys 3 coffees ($2 each) and 4 muffins ($1 each). What is the total cost?",
-    "questionFr": "À Tim Hortons, un client achète 3 cafés ($2 pièce) et 4 muffins ($1 pièce). Quel est le coût total?",
+    "question": "During a hockey tournament, a team scored 2 goals in the first period and 3 more goals in the second period. If they continued scoring at the same rate, how many goals would they score in 5 periods? A local team is trying to predict their performance based on past games.",
+    "questionFr": "Pendant un tournoi de hockey, une équipe a marqué 2 buts dans la première période et 3 buts supplémentaires dans la deuxième période. Si elles continuaient à marquer à ce rythme, combien de buts auraient-elles marqué en 5 périodes? Une équipe locale essaie de prédire sa performance en se basant sur les matchs passés.",
     "choices": [
       "10",
-      "12",
-      "14",
-      "16"
+      "15",
+      "20",
+      "25"
     ],
-    "answer": "10",
-    "hint": "Multiply quantities by prices and sum the results.",
+    "answer": "15",
+    "hint": "Find the rate of goals per period first.",
     "steps": [
-      "Calculate coffee cost: 3 × $2 = $6.",
-      "Calculate muffin cost: 4 × $1 = $4.",
-      "Total = $6 + $4 = $10."
-    ]
-  },
-  {
-    "grade": 9,
-    "topic": "Graphing Lines",
-    "question": "A maple syrup farmer collects 2 liters per day. How many liters will they collect after 7 days?",
-    "questionFr": "Un fermier de sirop d'érable collecte 2 litres par jour. Combien de litres collectera-t-il après 7 jours?",
-    "choices": [
-      "12",
-      "14",
-      "16",
-      "18"
-    ],
-    "answer": "14",
-    "hint": "Use the equation y = mx + b where m is the daily rate.",
-    "steps": [
-      "Identify rate: 2 liters/day.",
-      "Calculate total: 2 × 7 = 14 liters."
+      "Calculate the total goals per period: 2 + 3 = 5 goals/period.",
+      "Multiply by 5 periods: 5 × 5 = 25 goals."
     ]
   },
   {
     "grade": 9,
     "topic": "Similar Triangles",
-    "question": "During camping, a camper uses a mirror to measure a tree's height. The mirror is 2 meters from the tree and 5 meters from the camper. If the camper's eye height is 1.5 meters, what is the tree's height?",
-    "questionFr": "Pendant le camping, un campeur utilise un miroir pour mesurer la hauteur d'un arbre. Le miroir est à 2 mètres de l'arbre et à 5 mètres du campeur. Si la hauteur des yeux du campeur est de 1,5 mètre, quelle est la hauteur de l'arbre?",
+    "question": "A maple syrup producer uses a scale model of a barrel to calculate the original height. If the model’s diameter is 6 cm and the actual barrel’s diameter is 30 cm, and the model’s height is 9 cm, what is the actual height? (Assume similar shapes.)",
+    "questionFr": "Un producteur de sirop d’érable utilise un modèle à échelle d’un tonneau pour calculer la hauteur réelle. Si le diamètre du modèle est de 6 cm et celui du tonneau réel est de 30 cm, et que la hauteur du modèle est de 9 cm, quelle est la hauteur réelle? (Assumez des formes semblables.)",
     "choices": [
-      "3.0",
-      "3.75",
-      "4.0",
-      "4.5"
+      "15 cm",
+      "27 cm",
+      "45 cm",
+      "54 cm"
     ],
-    "answer": "3.75",
-    "hint": "Set up a proportion based on similar triangles.",
+    "answer": "45 cm",
+    "hint": "Set up a proportion using the diameters first.",
     "steps": [
-      "Write proportion: Tree height / 5 = 1.5 / 2.",
-      "Solve for tree height: 1.5 × 5 ÷ 2 = 3.75."
+      "Find the scale factor: 30 cm / 6 cm = 5.",
+      "Multiply the model height by 5: 9 cm × 5 = 45 cm."
     ]
   },
   {
     "grade": 9,
-    "topic": "Trigonometry",
-    "question": "A ship is 100 meters from a lighthouse. The angle of elevation to the top is 30°. What is the lighthouse's height? (Use tan(30°) ≈ 0.577)",
-    "questionFr": "Un bateau est à 100 mètres d'un phare. L'angle d'élévation vers le sommet est de 30°. Quelle est la hauteur du phare? (Utilisez tan(30°) ≈ 0.577)",
+    "topic": "Polynomials",
+    "question": "A Tim Hortons franchise sells 300 coffees daily, with 40% being lattes. If they increase the number of lattes by 50, what is the polynomial expression for the new total coffees sold? (Let x = 100.)",
+    "questionFr": "Une franchise Tim Hortons vend 300 cafés quotidiennement, dont 40% étant des lattes. Si ils augmentent le nombre de lattes de 50, quelle est l'expression polynomiale pour le nouveau total de cafés vendus? (Laissez x = 100.)",
     "choices": [
-      "50",
-      "57.7",
-      "60",
-      "65"
+      "3x + 50",
+      "0.4x + 50",
+      "3x + 150",
+      "0.4x + 150"
     ],
-    "answer": "57.7",
-    "hint": "Use the tangent function: tan(theta) = opposite / adjacent.",
+    "answer": "0.4x + 150",
+    "hint": "Convert percentages to decimals and combine like terms.",
     "steps": [
-      "Identify sides: opposite = height, adjacent = 100 m.",
-      "Calculate height: 100 × tan(30°) ≈ 57.7 m."
+      "Calculate 40% of 300: 0.4 × 300 = 120.",
+      "Add the increase: 120 + 50 = 170. Express as 0.4x + 150."
     ]
   },
   {
-    "grade": 11,
-    "topic": "Financial Math",
-    "question": "Emma saves $50 every month for 12 months in a savings account with 5% annual interest compounded monthly. How much money will she have at the end of the year? (Use formula: FV = P × [( (1 + r)^n - 1 ) / r])",
-    "questionFr": "Emma économise 50 $ chaque mois pendant 12 mois dans un compte épargne avec un taux d’intérêt annuel de 5 % composé mensuellement. Combien d’argent aura-t-elle à la fin de l’année? (Utilisez la formule : FV = P × [( (1 + r)^n - 1 ) / r])",
+    "grade": 9,
+    "topic": "Statistics",
+    "question": "In a school survey, 60 students preferred hockey, 45 preferred basketball, and 30 preferred soccer. What percentage of students preferred hockey? (Round to nearest whole number.)",
+    "questionFr": "Dans un sondage scolaire, 60 étudiants préféraient le hockey, 45 le basketball et 30 le soccer. Quel pourcentage d’étudiants préféraient le hockey? (Arrondissez au nombre entier le plus proche.)",
     "choices": [
-      "$600",
-      "$613.50",
-      "$650",
-      "$700"
+      "40%",
+      "50%",
+      "60%",
+      "70%"
     ],
-    "answer": "$613.50",
-    "hint": "Use the compound interest formula for regular contributions and calculate step by step.",
+    "answer": "50%",
+    "hint": "Divide hockey votes by total students first.",
     "steps": [
-      "Calculate the monthly interest rate (0.05/12).",
-      "Apply the future value formula with P=50, r=0.05/12, n=12."
+      "Find total students: 60 + 45 + 30 = 135.",
+      "Calculate (60 / 135) × 100 ≈ 44.44% → 44%."
     ]
   },
   {
-    "grade": 11,
-    "topic": "Sequences/Series",
-    "question": "A campsite has a triangular stack of logs where each row has 2 more logs than the row above. If the first row has 3 logs, how many logs are in the 10th row?",
-    "questionFr": "Un camping a une pile triangulaire de troncs où chaque rangée a 2 plus de troncs que la rangée au-dessus. Si la première rangée a 3 troncs, combien y a-t-il de troncs dans la 10e rangée?",
+    "grade": 10,
+    "topic": "Quadratic Equations",
+    "question": "A hockey player shoots a puck along a parabolic path modeled by the equation h(t) = -5t² + 20t + 1. What is the maximum height the puck reaches?",
+    "questionFr": "Un joueur de hockey lance une rondelle suivant une trajectoire parabolique décrite par l'équation h(t) = -5t² + 20t + 1. Quelle est la hauteur maximale que la rondelle atteint?",
     "choices": [
-      "120",
-      "125",
-      "130",
-      "135"
-    ],
-    "answer": "120",
-    "hint": "Use the arithmetic series formula to find the total number of logs.",
-    "steps": [
-      "Identify the first term (a=3) and common difference (d=2).",
-      "Apply the formula for the sum of an arithmetic series: n/2 × [2a + (n-1)d]."
-    ]
-  },
-  {
-    "grade": 11,
-    "topic": "Functions",
-    "question": "A hockey puck's height above the ground after t seconds is modeled by h(t) = -16t² + 20t. How long does it take for the puck to hit the ground? (Round to two decimal places)",
-    "questionFr": "La hauteur d’un puck de hockey au-dessus du sol après t secondes est modélisée par h(t) = -16t² + 20t. Combien de temps faut-il pour que le puck touche le sol? (Arrondissez à deux décimales)",
-    "choices": [
-      "1 s",
-      "1.25 s",
-      "2 s",
-      "3 s"
-    ],
-    "answer": "1.25 s",
-    "hint": "Solve the quadratic equation h(t) = 0 to find the time when the puck hits the ground.",
-    "steps": [
-      "Set h(t) = 0 and factor the equation.",
-      "Solve for t and select the positive root."
-    ]
-  },
-  {
-    "grade": 11,
-    "topic": "Trigonometric Identities",
-    "question": "A flagpole casts a 15m shadow when the sun is at a 30° angle. What is the height of the flagpole? (Use tan(30°) ≈ 0.577)",
-    "questionFr": "Un poteau d’ajonc projette une ombre de 15 m lorsque le soleil est à 30°. Quelle est la hauteur du poteau? (Utilisez tan(30°) ≈ 0.577)",
-    "choices": [
-      "8.66 m",
       "15 m",
-      "25.7 m",
-      "10 m"
+      "21 m",
+      "25 m",
+      "30 m"
     ],
-    "answer": "8.66 m",
-    "hint": "Use the tangent function to relate the angle, opposite side (height), and adjacent side (shadow).",
+    "answer": "25 m",
+    "hint": "Use the vertex formula for a quadratic equation.",
     "steps": [
-      "Draw a right triangle with the flagpole as the opposite side and shadow as the adjacent side.",
-      "Apply tan(θ) = opposite / adjacent to solve for height."
+      "Identify the coefficients a = -5, b = 20.",
+      "Calculate the vertex using t = -b/(2a)."
     ]
   },
   {
-    "grade": 11,
-    "topic": "Logarithms",
-    "question": "The pH of maple syrup is determined by the formula pH = -log[H+]. If the hydrogen ion concentration is 1.58×10^-4 mol/L, what is the pH of the syrup? (Round to two decimal places)",
-    "questionFr": "Le pH du sirop d’érable est déterminé par la formule pH = -log[H+]. Si la concentration ionique hydrogène est de 1,58×10^-4 mol/L, quel est le pH du sirop? (Arrondissez à deux décimales)",
+    "grade": 10,
+    "topic": "Systems of Equations",
+    "question": "A local Tim Hortons sells maple syrup in 1L and 2L containers. If 10 containers sold for $60 and 15 containers for $90, how many 2L containers were sold?",
+    "questionFr": "Un local Tim Hortons vend de la syrop d'érable en contenants de 1L et 2L. Si 10 contenants ont été vendus pour 60 $ et 15 contenants pour 90 $, combien de contenants de 2L ont été vendus?",
     "choices": [
-      "3.80",
-      "4.0",
-      "3.5",
-      "3.9"
+      "5",
+      "7",
+      "10",
+      "15"
     ],
-    "answer": "3.80",
-    "hint": "Use logarithmic properties to calculate the negative logarithm of the hydrogen ion concentration.",
+    "answer": "10",
+    "hint": "Set up two equations with variables for each container type.",
     "steps": [
-      "Calculate log(1.58×10^-4) using log(a×10^b) = log(a) + b.",
-      "Apply the negative sign and round to two decimal places."
+      "Let x = 1L containers, y = 2L containers. Create equations 1x + 2y = 60 and 1x + 2y = 90.",
+      "Subtract equations to find the difference."
+    ]
+  },
+  {
+    "grade": 10,
+    "topic": "Circle Geometry",
+    "question": "A circular pond has a diameter of 10 meters. What is the area of the pond?",
+    "questionFr": "Un lac circulaire a un diamètre de 10 mètres. Quelle est l'aire du lac?",
+    "choices": [
+      "15.7 m²",
+      "31.4 m²",
+      "78.5 m²",
+      "157 m²"
+    ],
+    "answer": "78.5 m²",
+    "hint": "Use the formula for area of a circle with radius r.",
+    "steps": [
+      "Calculate radius (r = diameter/2 = 5m).",
+      "Apply A = πr² with π ≈ 3.14."
+    ]
+  },
+  {
+    "grade": 10,
+    "topic": "Trigonometry",
+    "question": "A lighthouse 50 meters tall casts a shadow 30 meters long. What is the angle of elevation to the top of the lighthouse?",
+    "questionFr": "Un phare de 50 mètres de haut projette une ombre de 30 mètres. Quel est l'angle d'élévation vers le sommet du phare?",
+    "choices": [
+      "30°",
+      "40°",
+      "50°",
+      "60°"
+    ],
+    "answer": "50°",
+    "hint": "Use tangent ratio (opposite/adjacent).",
+    "steps": [
+      "Identify opposite side (50m) and adjacent side (30m).",
+      "Use arctangent to find the angle."
+    ]
+  },
+  {
+    "grade": 10,
+    "topic": "Surface Area",
+    "question": "A camping tent is shaped like a triangular prism with a base of 3m, height of 2m, and length of 5m. What is its surface area?",
+    "questionFr": "Un abri de camping a la forme d'un prisme triangulaire avec une base de 3 m, une hauteur de 2 m, et une longueur de 5 m. Quelle est sa surface totale?",
+    "choices": [
+      "30 m²",
+      "40 m²",
+      "50 m²",
+      "60 m²"
+    ],
+    "answer": "50 m²",
+    "hint": "Calculate areas of two triangular bases and rectangular sides.",
+    "steps": [
+      "Find area of triangular base (½×3×2 = 3 m²).",
+      "Multiply by 2 and add areas of three rectangles (3×5 + 2×5 + 3×5 = 50 m²)."
     ]
   },
   {
     "grade": 12,
-    "topic": "Vectors",
-    "question": "A delivery driver in Toronto needs to deliver packages to two locations. The first is 3 km east and 4 km north, then the second is 5 km west and 2 km south. What is the resultant displacement vector from the starting point to the second location?",
-    "questionFr": "Un livreur à Toronto doit livrer des colis à deux emplacements. Le premier est à 3 km est et 4 km nord, puis le second est à 5 km ouest et 2 km sud. Quel est le vecteur déplacement résultant du point de départ au second emplacement?",
+    "topic": "Quadratics",
+    "question": "A local maple syrup producer sells 100 jars per week at $10 each. To increase sales, they plan to reduce the price by $1 per jar. How many jars must they sell weekly to maximize revenue? (Revenue = price × quantity)",
+    "questionFr": "Un producteur local de sirop d'érable vend 100 bouteilles par semaine à $10 chacune. Pour augmenter les ventes, ils planifient de réduire le prix de $1 par bouteille. Combien de bouteilles doivent-ils vendre par semaine pour maximiser le revenu ? (Revenu = prix × quantité)",
     "choices": [
-      "2 km west and 2 km north",
-      "3 km east and 4 km north",
-      "5 km west and 2 km south",
-      "7 km northeast"
+      "350",
+      "400",
+      "450",
+      "500"
     ],
-    "answer": "2 km west and 2 km north",
-    "hint": "Add the horizontal and vertical components separately.",
+    "answer": "450",
+    "hint": "Model the revenue as a quadratic equation and find its vertex.",
     "steps": [
-      "Calculate total east-west displacement: 3 km east - 5 km west = -2 km (2 km west).",
-      "Calculate total north-south displacement: 4 km north - 2 km south = +2 km (2 km north)."
+      "Let x = number of $1 reductions. Revenue = (10 - x)(100 + 10x).",
+      "Expand and find the maximum value using vertex formula (-b/(2a))."
+    ]
+  },
+  {
+    "grade": 12,
+    "topic": "Systems of Equations",
+    "question": "At a Tim Hortons hockey tournament, a team earns 2 points for a win and 1 point for an overtime loss. If a team has 18 points from 10 games, how many overtime losses did they have?",
+    "questionFr": "À un tournoi de hockey à Tim Hortons, une équipe gagne 2 points pour une victoire et 1 point pour une défaite en prolongation. Si une équipe a 18 points après 10 matchs, combien de défaits en prolongation ont-elles eu ?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": "6",
+    "hint": "Set up equations for total games and total points.",
+    "steps": [
+      "Let w = wins, l = overtime losses. w + l = 10 and 2w + l = 18.",
+      "Subtract equations to solve for l."
     ]
   },
   {
     "grade": 12,
     "topic": "Probability Distributions",
-    "question": "At a Tim Hortons in Vancouver, the average number of maple syrup bottles sold per day is 150 with a standard deviation of 20. What is the probability that on a randomly selected day, more than 170 bottles are sold?",
-    "questionFr": "À un Tim Hortons de Vancouver, le nombre moyen de bouteilles de sirop d'érable vendues par jour est de 150 avec un écart-type de 20. Quelle est la probabilité que sur un jour sélectionné au hasard, plus de 170 bouteilles soient vendues?",
+    "question": "A local store has 10 maple syrup jars, 3 of which are premium grade. If 4 jars are randomly selected, what is the probability exactly 2 are premium?",
+    "questionFr": "Un magasin local a 10 bouteilles de sirop d'érable, 3 étant de grade premium. Si 4 bouteilles sont sélectionnées au hasard, quelle est la probabilité que 2 soient premium ?",
     "choices": [
-      "0.0668",
-      "0.1587",
-      "0.8413",
-      "0.9332"
+      "0.16",
+      "0.26",
+      "0.36",
+      "0.46"
     ],
-    "answer": "0.0668",
-    "hint": "Convert the value to a z-score and use the standard normal distribution table.",
+    "answer": "0.26",
+    "hint": "Use combination formula for hypergeometric probability.",
     "steps": [
-      "Calculate z-score: (170 - 150)/20 = 1.0.",
-      "Find the area to the right of z = 1.0 in the standard normal table (0.1587), subtract from 1 to get 0.0668."
-    ]
-  },
-  {
-    "grade": 12,
-    "topic": "Combinations/Permutations",
-    "question": "A hockey team has 12 players. How many ways can the coach choose a captain and vice-captain if the order matters?",
-    "questionFr": "Une équipe de hockey compte 12 joueurs. Combien de façons le coach peut-il choisir un capitaine et un vice-capitaine si l'ordre compte?",
-    "choices": [
-      "132",
-      "66",
-      "12",
-      "72"
-    ],
-    "answer": "132",
-    "hint": "Use permutations since order matters.",
-    "steps": [
-      "First, select the captain: 12 choices.",
-      "Then, select the vice-captain from remaining 11 players: 11 choices.",
-      "Total ways: 12 × 11 = 132."
-    ]
-  },
-  {
-    "grade": 12,
-    "topic": "Derivatives",
-    "question": "The volume of an ice cube is given by V(t) = 4t³ - 3t² + 2t, where t is time in hours. What is the rate of change of the volume after 2 hours?",
-    "questionFr": "Le volume d'un cube de glace est donné par V(t) = 4t³ - 3t² + 2t, où t est le temps en heures. Quel est le taux de variation du volume après 2 heures?",
-    "choices": [
-      "38",
-      "40",
-      "42",
-      "44"
-    ],
-    "answer": "38",
-    "hint": "Differentiate the volume function and substitute t = 2.",
-    "steps": [
-      "Find the derivative V’(t) = 12t² - 6t + 2.",
-      "Substitute t = 2: 12*(4) - 6*(2) + 2 = 48 - 12 + 2 = 38."
-    ]
-  },
-  {
-    "grade": 12,
-    "topic": "Advanced Functions",
-    "question": "A Ferris wheel with a radius of 20 meters completes one rotation every 60 seconds. What is the maximum height of a passenger above the ground?",
-    "questionFr": "Une roue de Ferris avec un rayon de 20 mètres effectue une rotation complète toutes les 60 secondes. Quelle est la hauteur maximale d'un passager au-dessus du sol?",
-    "choices": [
-      "20 meters",
-      "40 meters",
-      "60 meters",
-      "80 meters"
-    ],
-    "answer": "40 meters",
-    "hint": "The maximum height occurs at the top of the wheel.",
-    "steps": [
-      "The diameter of the wheel is 2 × 20 = 40 meters.",
-      "Assuming the center is 20 meters above the ground, the maximum height is 20 + 20 = 40 meters."
+      "Calculate C(3,2) × C(7,2) / C(10,4).",
+      "Simplify to find probability ≈ 0.26."
     ]
   }
 ]
