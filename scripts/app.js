@@ -610,7 +610,11 @@ async function submitQuizAnswers(quizId, answers, resultEl, timeSeconds) {
   }
 
   try {
-    const payload = JSON.stringify({ userId: u.userId, quizId, answers, timeSeconds: timeSeconds ?? null });
+    const submission = { userId: u.userId, quizId, answers, timeSeconds: timeSeconds ?? null };
+    if (quizId.startsWith('2026-12-28-') && window.DMK_QUIZ_REVISION) {
+      submission.quizRevision = window.DMK_QUIZ_REVISION;
+    }
+    const payload = JSON.stringify(submission);
     // Show progress message if taking long (Vercel cold start)
     const slowTimer = setTimeout(() => { resultEl.textContent = 'Still submitting\u2026 please wait'; }, 8000);
     const res = await fetch(`${API}/api/submit`, {
