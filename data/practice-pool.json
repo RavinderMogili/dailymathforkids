@@ -21,25 +21,25 @@
     "grade": 1,
     "topic": "Coins",
     "question": "A child has 2 loonies and 1 dime. How much money does the child have in total?",
-    "questionFr": "Un enfant a 2 loonies et 1 dime. Combien d'argent l'enfant a-t-il en total?",
+    "questionFr": "Un enfant a 2 pièces de 1 dollar et une pièce de 10 cents. Quelle somme a-t-il ?",
     "choices": [
-      "60 cents",
-      "50 cents",
-      "40 cents",
-      "70 cents"
+      "$2.10",
+      "$2.01",
+      "$1.10",
+      "$2.20"
     ],
-    "answer": "60 cents",
-    "hint": "Add the value of each coin together.",
+    "answer": "$2.10",
+    "hint": "Add the two dollar coins, then add the dime.",
     "steps": [
-      "2 loonies = 2 × 50 cents = 100 cents.",
-      "100 cents + 10 cents = 110 cents? Wait, that’s incorrect. Let me recheck."
+      "Each loonie is $1, so two are $2.",
+      "The dime adds $0.10, giving $2.10."
     ]
   },
   {
     "grade": 1,
     "topic": "Comparing Numbers",
     "question": "At a campsite, there are 8 tents and 5 trees. Which is more, the number of tents or trees?",
-    "questionFr": "À un campsite, il y a 8 tentes et 5 arbres. Quel est le plus grand, le nombre de tentes ou d'arbres?",
+    "questionFr": "Au camping, il y a 8 tentes et 5 arbres. Y a-t-il plus de tentes ou plus d’arbres ?",
     "choices": [
       "Tents",
       "Trees",
@@ -57,7 +57,7 @@
     "grade": 1,
     "topic": "Skip Counting",
     "question": "A box of maple syrup has 5 jars. How many jars are in 3 boxes?",
-    "questionFr": "Un boîte de sirop d'érable contient 5 bocaux. Combien de bocaux y a-t-il dans 3 boîtes?",
+    "questionFr": "Une boîte contient 5 pots de sirop d’érable. Combien y a-t-il de pots dans 3 boîtes identiques ?",
     "choices": [
       "10",
       "15",
@@ -111,18 +111,18 @@
     "grade": 2,
     "topic": "Counting Coins",
     "question": "If you have 2 quarters and 3 dimes, how much money do you have?",
-    "questionFr": "Si vous avez 2 quarters et 3 dimes, combien d'argent avez-vous?",
+    "questionFr": "Tu as 2 pièces de 25 cents et 3 pièces de 10 cents. Quelle somme as-tu ?",
     "choices": [
-      "50 cents",
+      "80 cents",
       "60 cents",
       "40 cents",
       "70 cents"
     ],
-    "answer": "50 cents",
-    "hint": "Calculate the total value of the coins.",
+    "answer": "80 cents",
+    "hint": "Count quarters in groups of 25 cents and dimes in groups of 10 cents.",
     "steps": [
-      "2 quarters = 50 cents.",
-      "3 dimes = 30 cents. 50 + 30 = 80? Wait, no—correct total is 50 cents!"
+      "Two quarters are 2 × 25 = 50 cents.",
+      "Three dimes are 30 cents. Together that is 50 + 30 = 80 cents."
     ]
   },
   {
@@ -165,7 +165,7 @@
     "grade": 2,
     "topic": "Length (cm/m)",
     "question": "A rope is 2 meters long. If you cut off 50 centimeters, how long is the remaining rope?",
-    "questionFr": "Un ruban mesure 2 mètres de long. Si vous enlevez 50 centimètres, combien mesure le ruban restant?",
+    "questionFr": "Une corde mesure 2 mètres. Si tu en coupes 50 centimètres, combien de mètres reste-t-il ?",
     "choices": [
       "1.5 m",
       "1.0 m",
@@ -236,8 +236,8 @@
   {
     "grade": 3,
     "topic": "Perimeter",
-    "question": "A camping tent is 5 meters long and 3 meters wide. What is the perimeter of the tent?",
-    "questionFr": "Un abri de camping mesure 5 mètres de long et 3 mètres de large. Quel est le périmètre de l'abri?",
+    "question": "A tent has a rectangular floor 5 m long and 3 m wide. What is its perimeter in metres?",
+    "questionFr": "Le plancher rectangulaire d’une tente mesure 5 m sur 3 m. Quel est son périmètre en mètres ?",
     "choices": [
       "8",
       "12",
@@ -245,10 +245,10 @@
       "20"
     ],
     "answer": "16",
-    "hint": "Add the lengths of all sides.",
+    "hint": "Add the lengths of the four edges.",
     "steps": [
-      "Add length and width: 5 + 3 = 8 meters",
-      "Multiply by 2: 8 × 2 = 16 meters"
+      "Two long edges measure 10 m together and two short edges measure 6 m.",
+      "The perimeter is 10 + 6 = 16 m."
     ]
   },
   {
@@ -327,7 +327,7 @@
     "grade": 4,
     "topic": "Multiplication",
     "question": "A Tim Hortons customer buys 6 hot dogs at $2 each. How much does it cost?",
-    "questionFr": "Un client de Tim Hortons achète 6 saucissons à 2 $ pièce. Combien coûte cela?",
+    "questionFr": "Un client de Tim Hortons achète 6 hot-dogs à 2 $ chacun. Quel est le coût total ?",
     "choices": [
       "$10",
       "$12",
@@ -337,8 +337,8 @@
     "answer": "$12",
     "hint": "Multiply the number of hot dogs by the cost per hot dog.",
     "steps": [
-      "Calculate 6 x $2 = $12",
-      "Add the total cost"
+      "Each hot dog costs $2.",
+      "6 × $2 = $12."
     ]
   },
   {
@@ -417,7 +417,7 @@
     "grade": 5,
     "topic": "Percent",
     "question": "A shirt is 20% off its original price of $50. What is the discount amount?",
-    "questionFr": "Un chandail est en solde à 20% de son prix original de $50. Quel est le montant de la réduction?",
+    "questionFr": "Un chandail coûte 50 $ avant une remise de 20 %. Quel est le montant de la remise ?",
     "choices": [
       "$5",
       "$10",
@@ -542,19 +542,19 @@
   {
     "grade": 7,
     "topic": "Integer Operations",
-    "question": "A hockey team scored 5 goals in the first period, lost 2 goals in the second period, and scored 3 goals in the third period. What is the total number of goals they scored? (Hint: Use positive and negative integers for goals scored and conceded.)",
-    "questionFr": "Un équipe de hockey a marqué 5 buts dans la première période, perdu 2 buts dans la deuxième période et marqué 3 buts dans la troisième période. Quel est le nombre total de buts marqués? (indice: Utilisez des entiers positifs et négatifs pour les buts marqués et perdus.)",
+    "question": "A team scored 5 goals in the first period and 3 in the third. Its opponents scored 2 in the second. There were no other goals. What was the team’s goal difference (scored minus conceded)?",
+    "questionFr": "Une équipe a marqué 5 buts en première période et 3 en troisième. Ses adversaires ont marqué 2 buts en deuxième. Il n’y a pas eu d’autres buts. Quelle est la différence de buts de l’équipe (buts marqués moins buts encaissés) ?",
     "choices": [
       "3",
-      "5",
+      "6",
       "7",
       "8"
     ],
-    "answer": "5",
-    "hint": "Add all positive goals and subtract conceded goals.",
+    "answer": "6",
+    "hint": "Add the goals scored, then subtract the goals conceded.",
     "steps": [
-      "Add goals scored: 5 + 3 = 8",
-      "Subtract conceded goals: 8 - 2 = 6"
+      "The team scored 5 + 3 = 8 goals.",
+      "Its goal difference is 8 - 2 = +6."
     ]
   },
   {
@@ -598,8 +598,8 @@
   {
     "grade": 7,
     "topic": "Probability",
-    "question": "A die is rolled. What is the probability of rolling a number less than 4? (Hint: Count favorable outcomes over total outcomes.)",
-    "questionFr": "On lance un dé. Quelle est la probabilité de faire un nombre inférieur à 4? (indice: Comptez les issues favorables par rapport aux issues totales.)",
+    "question": "A fair die numbered 1 through 6 is rolled. What is the probability of a number below 4?",
+    "questionFr": "On lance un dé équilibré numéroté de 1 à 6. Quelle est la probabilité d’obtenir un nombre inférieur à 4 ?",
     "choices": [
       "1/3",
       "1/2",
@@ -607,29 +607,28 @@
       "3/4"
     ],
     "answer": "1/2",
-    "hint": "Favorable outcomes are 1, 2, 3.",
+    "hint": "Count faces with a value below 4 and compare with all faces.",
     "steps": [
-      "Total outcomes: 6",
-      "Favorable outcomes: 3",
-      "Probability: 3/6 = 1/2"
+      "The favourable faces are 1, 2 and 3.",
+      "Three of six equally likely faces qualify, so 3/6 = 1/2."
     ]
   },
   {
     "grade": 8,
     "topic": "Pythagorean Theorem",
-    "question": "A hockey player skates from one corner of a hockey rink to the opposite corner. If the rink is 20 meters wide and 60 meters long, how far does the player skate? (Round to the nearest meter.)",
-    "questionFr": "Un joueur de hockey patine d'un coin d'un terrain de hockey à l'opposé. Si le terrain mesure 20 mètres de largeur et 60 mètres de longueur, combien de mètres patine-t-il? (Arrondissez au mètre le plus proche.)",
+    "question": "A skater crosses a rectangular 20 m by 60 m rink in a straight line between opposite corners. How far is that to the nearest metre?",
+    "questionFr": "Un patineur traverse en ligne droite une patinoire rectangulaire de 20 m sur 60 m entre deux coins opposés. Quelle distance parcourt-il au mètre près ?",
     "choices": [
-      "65",
-      "75",
-      "80",
-      "90"
+      "65 m",
+      "63 m",
+      "80 m",
+      "90 m"
     ],
-    "answer": "75",
-    "hint": "Use the Pythagorean theorem: a² + b² = c²",
+    "answer": "63 m",
+    "hint": "The straight diagonal is the hypotenuse of a right triangle.",
     "steps": [
-      "Calculate 20² + 60² = 400 + 3600 = 4000",
-      "Find the square root of 4000 ≈ 63.25, round to 63 m"
+      "The squared diagonal is 20² + 60² = 4000 m².",
+      "√4000 ≈ 63.25, so the distance rounds to 63 m."
     ]
   },
   {
@@ -689,19 +688,19 @@
   {
     "grade": 8,
     "topic": "Two-Step Equations",
-    "question": "A maple syrup producer collects 5 liters of sap to make 1 liter of syrup. If they need 15 liters of syrup for a festival, how many taps are needed if each tap produces 2 liters of sap per day?",
-    "questionFr": "Un producteur de sirop d'érable collecte 5 litres de sirop brut pour faire 1 litre de sirop. S'ils ont besoin de 15 litres de sirop pour un festival, combien de troncs sont nécessaires si chaque tronc produit 2 litres de sirop brut par jour?",
+    "question": "To make 15 L of syrup, a producer needs 5 L of sap per litre of syrup. Each tap yields 2 L of sap per day. What is the minimum number of taps needed to collect enough in one day?",
+    "questionFr": "Pour produire 15 L de sirop, il faut 5 L de sève par litre de sirop. Chaque entaille donne 2 L de sève par jour. Combien d’entailles faut-il au minimum pour recueillir assez de sève en une journée ?",
     "choices": [
       "15",
       "20",
       "25",
-      "30"
+      "38"
     ],
-    "answer": "30",
-    "hint": "First find total sap needed, then divide by sap per tap",
+    "answer": "38",
+    "hint": "Find how much sap is needed, then divide by one tap’s daily output and round up.",
     "steps": [
-      "Calculate sap needed: 15 liters × 5 = 75 liters",
-      "Divide by sap per tap: 75 ÷ 2 = 37.5 ≈ 38 taps (but answer is 30, need to adjust logic)"
+      "15 × 5 = 75 litres of sap are needed.",
+      "75 ÷ 2 = 37.5. Since 37 taps yield only 74 litres, 38 taps are needed."
     ]
   },
   {
@@ -744,18 +743,18 @@
     "grade": 9,
     "topic": "Graphing Lines",
     "question": "A jar contains 10 coins, all loonies or toonies, totaling $15. How many toonies are there?",
-    "questionFr": "Un récipient contient 10 pièces, toutes des loonies ou des toonies, pour un total de 15 $. Combien de toonies y a-t-il?",
+    "questionFr": "Un pot contient 10 pièces de 1 $ ou de 2 $ qui valent 15 $ en tout. Combien y a-t-il de pièces de 2 $ ?",
     "choices": [
       "3",
       "5",
       "7",
       "8"
     ],
-    "answer": "7",
-    "hint": "Set up a system of equations for the number of coins and total value.",
+    "answer": "5",
+    "hint": "Start with ten one-dollar coins. Each swap for a toonie adds one dollar.",
     "steps": [
-      "Let x = loonies, y = toonies. x + y = 10 and 0.5x + 2y = 15.",
-      "Solve to find y = 7."
+      "Ten loonies would total $10.",
+      "The difference is $15 - $10 = $5, so 5 coins must be toonies."
     ]
   },
   {
@@ -797,62 +796,62 @@
   {
     "grade": 10,
     "topic": "Trigonometry",
-    "question": "During a hockey game, a player shoots a puck from 12 meters away from the net. If the angle of elevation to the top of the net is 15°, what is the height of the net? (Assume the net is vertical.)",
-    "questionFr": "Pendant un match de hockey, un joueur tire une rondelle à 12 mètres de la porte. Si l'angle d'élévation vers le haut de la porte est de 15°, quelle est la hauteur de la porte ? (Supposez que la porte est verticale.)",
+    "question": "From a point on level ground 12 m from a vertical sports net, the angle of elevation to the top is 15°. How tall is the net to the nearest centimetre?",
+    "questionFr": "Depuis un point au sol à 12 m d’un filet vertical sur un terrain horizontal, l’angle d’élévation du sommet est de 15°. Quelle est la hauteur du filet au centimètre près ?",
     "choices": [
-      "2.0 m",
-      "2.6 m",
-      "3.1 m",
-      "3.7 m"
+      "2.00 m",
+      "3.22 m",
+      "3.10 m",
+      "3.70 m"
     ],
-    "answer": "2.6 m",
-    "hint": "Use the tangent ratio (opposite/adjacent) with the given angle and distance.",
+    "answer": "3.22 m",
+    "hint": "Use tangent to relate the vertical height to the horizontal distance.",
     "steps": [
-      "Draw a right triangle with the net as the opposite side, distance as adjacent.",
-      "Calculate tan(15°) = height/12 → height = 12 * tan(15°)"
+      "tan(15°) = height ÷ 12.",
+      "The height is 12 × tan(15°) ≈ 3.21539 m, or 3.22 m."
     ]
   },
   {
     "grade": 10,
     "topic": "Systems of Equations",
-    "question": "Two friends, Alex and Sam, save money for a Tim Hortons visit. Alex saves $15 weekly, while Sam saves $10 weekly but starts with $50. After how many weeks will they have the same amount?",
-    "questionFr": "Deux amis, Alex et Sam, économisent de l'argent pour une visite à Tim Hortons. Alex économise 15 $ par semaine, tandis que Sam économise 10 $ par semaine mais commence avec 50 $. Après combien de semaines auront-ils la même somme ?",
+    "question": "Alex starts with $0 and saves $15 each week. Sam starts with $50 and saves $10 each week. When will their savings be equal?",
+    "questionFr": "Alex part de 0 $ et économise 15 $ par semaine. Sam commence avec 50 $ et économise 10 $ par semaine. Dans combien de semaines auront-ils la même somme ?",
     "choices": [
       "5 weeks",
       "7 weeks",
       "9 weeks",
       "10 weeks"
     ],
-    "answer": "7 weeks",
-    "hint": "Set up equations for each person's savings and solve for when they are equal.",
+    "answer": "10 weeks",
+    "hint": "Compare their weekly savings to find how fast the starting gap closes.",
     "steps": [
-      "Let x = weeks; Alex: 15x, Sam: 10x + 50.",
-      "Set 15x = 10x + 50 → 5x = 50 → x = 10 (wait, this is conflicting—need correction)."
+      "Alex saves $15 - $10 = $5 more each week.",
+      "It takes $50 ÷ $5 = 10 weeks to close the gap."
     ]
   },
   {
     "grade": 10,
     "topic": "Circle Geometry",
-    "question": "A circular garden has a radius of 5 meters. If a path 1 meter wide runs around the garden, what is the area of the path?",
-    "questionFr": "Un jardin circulaire a un rayon de 5 mètres. Si un chemin de 1 mètre de large court autour du jardin, quelle est l'aire du chemin ?",
+    "question": "A circular garden has a radius of 5 m. A 1 m wide path surrounds it on the outside. What is the area of the path?",
+    "questionFr": "Un jardin circulaire de rayon 5 m est entouré à l’extérieur d’un chemin de 1 m de largeur. Quelle est l’aire du chemin ?",
     "choices": [
       "25π m²",
       "30π m²",
-      "32π m²",
+      "11π m²",
       "34π m²"
     ],
-    "answer": "32π m²",
-    "hint": "Calculate the area of the larger circle minus the area of the garden.",
+    "answer": "11π m²",
+    "hint": "Subtract the inner disk’s area from the area inside the outer edge.",
     "steps": [
-      "Find area of outer circle (radius 6 m): π(6²) = 36π.",
-      "Subtract garden area (π(5²) = 25π) → 36π - 25π = 11π (wait, this is conflicting—need correction)."
+      "The outer radius is 5 + 1 = 6 m.",
+      "The path covers π(6² − 5²) = 11π m²."
     ]
   },
   {
     "grade": 10,
     "topic": "Surface Area of 3D Shapes",
-    "question": "A camping tent is shaped like a triangular prism with a base of 2 meters, height of 1.5 meters, and length of 4 meters. What is its surface area?",
-    "questionFr": "Un tente de camping a la forme d'un prisme triangulaire avec une base de 2 mètres, une hauteur de 1,5 mètre, et une longueur de 4 mètres. Quelle est sa surface totale ?",
+    "question": "A tent is a right triangular prism 3.5 m long. Each triangular end has a 3 m base, 2 m altitude and two 2.5 m sides. What is the total surface area including both ends and the floor?",
+    "questionFr": "Une tente forme un prisme droit de 3,5 m de longueur. Chaque extrémité triangulaire a une base de 3 m, une hauteur de 2 m et deux côtés de 2,5 m. Quelle est l’aire totale, extrémités et plancher compris ?",
     "choices": [
       "28 m²",
       "30 m²",
@@ -860,10 +859,10 @@
       "36 m²"
     ],
     "answer": "34 m²",
-    "hint": "Calculate the areas of all faces and add them together.",
+    "hint": "Find both triangular end areas and the area of each of the three rectangular panels.",
     "steps": [
-      "Triangular base area: (2*1.5)/2 = 1.5 m². Multiply by 2 for both bases: 3 m².",
-      "Rectangular sides: 2*(2*4) + 2*(1.5*4) = 16 + 12 = 28 m². Total: 3 + 28 = 31 (wait, this is conflicting—need correction)."
+      "The end triangles cover 2 × (3 × 2 ÷ 2) = 6 m².",
+      "The panels cover (3 + 2.5 + 2.5) × 3.5 = 28 m². The total is 34 m²."
     ]
   },
   {
@@ -887,8 +886,8 @@
   {
     "grade": 11,
     "topic": "Financial Math",
-    "question": "A student saves $1000 in a savings account with 5% annual interest, compounded annually. After 3 years, how much is the amount? (Use A = P(1 + r)^t)",
-    "questionFr": "Un étudiant économise 1000 $ dans un compte d'épargne avec un taux d'intérêt annuel de 5 %, composé annuellement. Après 3 ans, combien d'argent est-ce que l'étudiant a? (Utilisez A = P(1 + r)^t)",
+    "question": "A student saves $1000 in a savings account with 5% annual interest, compounded annually. After 3 years, how much is the amount? (Use A = P(1 + r)^t) Round to the nearest cent, rounding half a cent up.",
+    "questionFr": "Un étudiant économise 1000 $ dans un compte d'épargne avec un taux d'intérêt annuel de 5 %, composé annuellement. Après 3 ans, combien d'argent est-ce que l'étudiant a? (Utilisez A = P(1 + r)^t) Arrondis au cent près, un demi-cent vers le haut.",
     "choices": [
       "1050",
       "1157.63",
@@ -941,19 +940,19 @@
   {
     "grade": 11,
     "topic": "Trigonometry",
-    "question": "A person stands 50 meters from a tree and measures the angle of elevation to the top as 30°. What is the height of the tree?",
-    "questionFr": "Une personne se tient à 50 mètres d'un arbre et mesure l'angle d'élévation vers le sommet comme étant de 30°. Quelle est la hauteur de l'arbre?",
+    "question": "From ground level 50 m horizontally from the base of a vertical tree, the angle of elevation to the top is 30°. Find the height to the nearest centimetre.",
+    "questionFr": "À partir du sol, à 50 m horizontalement du pied d’un arbre vertical, l’angle d’élévation du sommet est de 30°. Trouve sa hauteur au centimètre près.",
     "choices": [
-      "28.87",
-      "30",
-      "50",
-      "35"
+      "28.87 m",
+      "30 m",
+      "50 m",
+      "35 m"
     ],
-    "answer": "28.87",
-    "hint": "Use the tangent ratio to relate the angle, opposite side, and adjacent side.",
+    "answer": "28.87 m",
+    "hint": "Use tangent to relate height to the horizontal distance.",
     "steps": [
-      "tan(30°) = height / 50",
-      "height = 50 * tan(30°) ≈ 28.87"
+      "tan(30°) = height ÷ 50.",
+      "50 × tan(30°) ≈ 28.87 m."
     ]
   },
   {
@@ -1024,15 +1023,15 @@
     "answer": "20",
     "hint": "Use the combination formula C(n, k) = n! / (k!(n-k)! ).",
     "steps": [
-      "Apply C(6,3) = 6! / (3! * 3!) = (720)/(6*6) = 20.",
-      "Count the number of ways to choose 3 items from 6."
+      "Choose three distinct items without considering order.",
+      "6 × 5 × 4 ÷ (3 × 2 × 1) = 20 combinations."
     ]
   },
   {
     "grade": 12,
     "topic": "Vectors",
-    "question": "A hiker walks 5 km east, 3 km north, then 2 km west and 4 km south. What is the resultant displacement's east-west component?",
-    "questionFr": "Un randonneur marche 5 km est, 3 km nord, puis 2 km ouest et 4 km sud. Quelle est la composante est-ouest du déplacement résultant ?",
+    "question": "A hiker walks 5 km east, 3 km north, then 2 km west and 4 km south. What is the resultant displacement's east-west component? Use kilometres and take east as positive.",
+    "questionFr": "Un randonneur marche 5 km est, 3 km nord, puis 2 km ouest et 4 km sud. Quelle est la composante est-ouest du déplacement résultant ? Donne la réponse en kilomètres, vers l’est positif.",
     "choices": [
       "3",
       "5",
@@ -1042,15 +1041,15 @@
     "answer": "3",
     "hint": "Add the east-west components and subtract the westward movement.",
     "steps": [
-      "Calculate net east-west movement: 5 km east - 2 km west = 3 km east.",
-      "Sum the east-west components for the resultant vector."
+      "North and south do not affect the east-west component.",
+      "Taking east as positive gives 5 - 2 = 3 km east."
     ]
   },
   {
     "grade": 12,
     "topic": "Probability Distributions",
-    "question": "A school has 10 students. What's the probability a specific student is selected for a 3-person committee?",
-    "questionFr": "Un collège a 10 élèves. Quelle est la probabilité qu'un élève spécifique soit sélectionné pour un comité de 3 personnes ?",
+    "question": "A school chooses a 3-person committee uniformly at random from 10 students. What is the probability a particular student is chosen?",
+    "questionFr": "Une école tire au hasard un comité de 3 élèves parmi 10, tous les comités ayant la même chance. Quelle est la probabilité qu’un élève donné soit choisi ?",
     "choices": [
       "1/10",
       "3/10",
