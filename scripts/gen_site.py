@@ -873,10 +873,12 @@ Generate EXACTLY 10 problems for {code} (4 Easy, 4 Medium, 2 Hard), in that orde
     return re.sub(r'[^\S\n]+\n', '\n', text)
 
 
-def safe_generate_today():
+def safe_generate_today(target_date=None):
     _require_llm_available("safe_generate_today")
 
-    today = datetime.date.today().isoformat()
+    # `target_date` (YYYY-MM-DD) lets the local daily task backfill a missed
+    # day; without it we generate today's quiz.
+    today = target_date or datetime.date.today().isoformat()
     slug = today
     md_path = DAILY_DIR / f"{slug}.md"
     html_path = DAILY_DIR / f"{slug}.html"
@@ -1556,6 +1558,12 @@ different topics per question; age-appropriate language."""
 
 
 if __name__ == "__main__":
-    safe_generate_today()
+    # Optional backfill: `python scripts/gen_site.py 2026-12-29` generates
+    # that specific day's quiz instead of today's (idempotent — the
+    # already-exists guard in safe_generate_today still applies).
+    _target = sys.argv[1] if len(sys.argv) > 1 else None
+    if _target:
+        datetime.date.fromisoformat(_target)  # raises on malformed input
+    safe_generate_today(_target)
     generate_practice_pool()
     rebuild_index_and_sitemap()
